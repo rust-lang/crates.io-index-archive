@@ -17,3 +17,4 @@
 {"name":"sansio","vers":"0.10.0","deps":[],"cksum":"bae34bf0fdedfc9b8afd615e165cbfd6706371e67572c37be5b875402b3e68df","features":{},"yanked":false,"pubtime":"2025-12-19T16:56:14Z"}
 {"name":"sansio","vers":"1.0.0","deps":[],"cksum":"0e8ead7e5eeefa9cb0a2a683d70024050c84e934278093341a56ac7c53d77dc0","features":{},"yanked":false,"pubtime":"2025-12-19T22:19:44Z"}
 {"name":"sansio","vers":"1.0.1","deps":[],"cksum":"c62751faa8bc286982334a082fe125184a29fc89d17775766e4f891b7d726980","features":{},"yanked":false,"pubtime":"2025-12-19T22:21:43Z"}
+{"name":"sansio","vers":"2.0.0","deps":[],"cksum":"cfa97e56708d5a84a3fdc995ff2a437ca2e693f50d3d2324260dffc063bef972","features":{},"yanked":false,"pubtime":"2026-11-28T20:22:24Z"}
