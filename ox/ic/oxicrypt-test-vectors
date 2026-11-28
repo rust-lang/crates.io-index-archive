@@ -6,3 +6,4 @@
 {"name":"oxicrypt-test-vectors","vers":"0.25.0","deps":[],"cksum":"87d1112c066c5df66b60c105a167887aac53b0b0bda51a85897209b3dc63fce4","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-10-17T23:18:13Z"}
 {"name":"oxicrypt-test-vectors","vers":"0.26.0","deps":[],"cksum":"c8dcdac6a777ea621f08e0d4edf7926bc3685c323420b24443d0ba533c99a623","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-10-24T16:21:01Z"}
 {"name":"oxicrypt-test-vectors","vers":"0.26.1","deps":[],"cksum":"d2f675ebec5e88a1aea32c2e32d9acc6d2adc4c4ac01aaafd4d6f045bca436b7","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-14T19:36:36Z"}
+{"name":"oxicrypt-test-vectors","vers":"0.27.0","deps":[],"cksum":"b5f9b1bd576e024429782c695609727f832cfc6dc85db36b59d5d15ce44a9aa6","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-28T17:30:52Z"}
