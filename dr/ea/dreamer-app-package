@@ -1,0 +1,1 @@
+{"name":"dreamer-app-package","vers":"0.15.0","deps":[{"name":"sha2","req":"^0.10.9","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b3a0d5be4742019c0e8bbe7395982abd2dbb0b6ba2ef774b15849792b5c8e4f4","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-28T16:06:31Z"}
