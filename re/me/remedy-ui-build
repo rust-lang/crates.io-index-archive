@@ -1,2 +1,3 @@
 {"name":"remedy-ui-build","vers":"1.1.1","deps":[],"cksum":"94bae0216d3d8514233816835f28480505bc9405da652080bea1dc4c91fed713","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-11-27T01:21:22Z"}
 {"name":"remedy-ui-build","vers":"1.1.2","deps":[],"cksum":"febd685a2573dfa28d4dc77af40f73b4ead199e1aca46fe21131c31563c50fea","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-11-27T04:32:29Z"}
+{"name":"remedy-ui-build","vers":"1.2.0","deps":[],"cksum":"9fcce57fb10d6ae3f6595b6c6f9545c78adefe3b38d70af0427f53f3db17212d","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-11-28T19:29:26Z"}
