@@ -1,0 +1,1 @@
+{"name":"muninn-text","vers":"1.0.0","deps":[{"name":"muninn-core","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"17549c465161ee7da8a7bd4f7f1374ad27b959f1698ed96774b63a0e6aae5499","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-28T18:27:44Z"}
