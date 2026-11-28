@@ -8,3 +8,4 @@
 {"name":"zconv","vers":"0.4.2","deps":[],"cksum":"c61e2bc77cc75af121879c7423c53932383b816c829983e0c5129cfc8a30fbe2","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T08:38:27Z"}
 {"name":"zconv","vers":"0.4.3","deps":[],"cksum":"fc23c5a71bbfc68bd0560fee6f71e9930ccbaf9b4d271b3b59525c25ca5a7dbb","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T12:54:00Z"}
 {"name":"zconv","vers":"0.4.4","deps":[],"cksum":"db0221ce2d116b72de2a116ca31346317ccf72b2787e6cd760050f2f9d0dc402","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T20:08:13Z"}
+{"name":"zconv","vers":"0.5.0","deps":[],"cksum":"614b230856bf72aa20a08e2ca982a8404e55e90f6d052e84a51ed10d1ca36630","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T21:52:13Z"}
