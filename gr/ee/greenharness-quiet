@@ -24,3 +24,4 @@
 {"name":"greenharness-quiet","vers":"5.4.0","deps":[],"cksum":"691571caeec72f90485139a4f1c79db9af33b922cd4f7613c75af4fbaa3d6933","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-27T08:42:33Z"}
 {"name":"greenharness-quiet","vers":"5.5.0","deps":[],"cksum":"d764efcaab45bd3f69bf69b21a76109193ed1f8c610e1793108655df4cc2bde9","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-27T12:17:24Z"}
 {"name":"greenharness-quiet","vers":"6.0.0","deps":[],"cksum":"da3129e55203573813732f2b31bb74b7b2ed2cb222b8a9b6a0d9e3ee16401d3e","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T15:20:47Z"}
+{"name":"greenharness-quiet","vers":"6.1.0","deps":[],"cksum":"cd9863a49cb510caf32112b388532c7fd274436f944c9a14feb8b6ce076bcdfc","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T19:03:27Z"}
