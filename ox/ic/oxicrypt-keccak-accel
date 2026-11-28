@@ -6,3 +6,4 @@
 {"name":"oxicrypt-keccak-accel","vers":"0.25.0","deps":[],"cksum":"f91ca8f8035642de10bd0d316bb36157eb26948c8da54849105d3590893d1dad","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-10-17T23:17:00Z"}
 {"name":"oxicrypt-keccak-accel","vers":"0.26.0","deps":[],"cksum":"4d6fe6ad63befab0add176fa3f9f27b82cb6abf4349e0affbc519d542314fc86","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-10-24T16:20:50Z"}
 {"name":"oxicrypt-keccak-accel","vers":"0.26.1","deps":[],"cksum":"b25d0db868db8f02a4bc7325bec2be0c7124670a4eff00690a84b997572ddd55","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-14T19:36:24Z"}
+{"name":"oxicrypt-keccak-accel","vers":"0.27.0","deps":[],"cksum":"46417f387776482a33d0616f5ca882a8d7804b538360168c5e89c9497101e238","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-28T17:30:40Z"}
