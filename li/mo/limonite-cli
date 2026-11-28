@@ -1,1 +1,2 @@
 {"name":"limonite-cli","vers":"0.0.0","deps":[],"cksum":"5841351eb2d3c04a2f530bf3b87fd0b949bad076c64c2d76d766655efbafb421","features":{},"yanked":false,"pubtime":"2026-11-28T16:26:33Z"}
+{"name":"limonite-cli","vers":"0.1.0","deps":[{"name":"sha2","req":"^0.10","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ae088b1d93a5768aebd17fd69448ec40cccde89fe43efa616a33068294a0e568","features":{},"yanked":false,"pubtime":"2026-11-28T21:30:06Z"}
