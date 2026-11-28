@@ -20,3 +20,4 @@
 {"name":"fuel-test-support","vers":"0.59.0","deps":[],"cksum":"f9d3d4f86d6b9acdafc4475cf0b64edf2623b9b954188a415d1b73a2cb4c3a98","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-27T10:14:45Z"}
 {"name":"fuel-test-support","vers":"0.60.0","deps":[],"cksum":"89f9a9480e685f0dcfe6d4e0a0201a2b1ee9cf2dfe118f475bed1a7d474d9be0","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T04:18:52Z"}
 {"name":"fuel-test-support","vers":"0.61.0","deps":[],"cksum":"a6b9abc953135c6a6f40d46c46d40e0ece7f57394e42fcf22b89311bbcebfa17","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T14:54:52Z"}
+{"name":"fuel-test-support","vers":"0.61.1","deps":[],"cksum":"3f406128d60a13e3830e4a5eb3c9a919a7f29e0928c778238372c1843978265d","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:40:58Z"}
