@@ -57,3 +57,4 @@
 {"name":"fiducial","vers":"0.40.0","deps":[],"cksum":"b90003c7a9017c168d58c99fed76f180e156f471db19f523a393ab1a5658eece","features":{},"yanked":false,"rust_version":"1.82","pubtime":"2026-11-17T16:02:05Z"}
 {"name":"fiducial","vers":"0.41.0","deps":[],"cksum":"317bea33a744e08aae1152a0a445823e0c2dbd5c84412265a87eaa162baa908d","features":{},"yanked":false,"rust_version":"1.82","pubtime":"2026-11-17T16:11:51Z"}
 {"name":"fiducial","vers":"0.42.0","deps":[],"cksum":"8da72b45b4736ed073e23fd77b7f90149a6018bc6d6136ef6208748469c7ae7e","features":{},"yanked":false,"rust_version":"1.82","pubtime":"2026-11-28T21:29:29Z"}
+{"name":"fiducial","vers":"0.43.0","deps":[],"cksum":"4c12eaabb22bfbb7d21872c2c89753e9e0e9620f4d5a1923b55a268697d5a4a9","features":{},"yanked":false,"rust_version":"1.82","pubtime":"2026-11-28T21:57:17Z"}
