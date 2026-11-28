@@ -24,3 +24,4 @@
 {"name":"greenharness-slots","vers":"5.4.0","deps":[],"cksum":"e773cb26f820d71a12e946315dd571abd5725b89ccc02796d1edd8ca46282936","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-27T08:42:36Z"}
 {"name":"greenharness-slots","vers":"5.5.0","deps":[],"cksum":"b92d0fa84d7642895867ce86ef00faa57fcadabd238f897c7f0d5ece293284c8","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-27T12:17:26Z"}
 {"name":"greenharness-slots","vers":"6.0.0","deps":[],"cksum":"39f1b102ccd8065463b8a14ae8d1d2fca3696c8cbcdc9d796b4b472d22bfa4b7","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T15:20:50Z"}
+{"name":"greenharness-slots","vers":"6.1.0","deps":[],"cksum":"9b5d6d6b72e490f42db972479a1fdefe946e07d1ac5d206eb908b3d16ddd5734","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T19:03:30Z"}
