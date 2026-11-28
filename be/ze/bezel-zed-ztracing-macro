@@ -31,3 +31,4 @@
 {"name":"bezel-zed-ztracing-macro","vers":"0.3.30+zed.e4a373","deps":[],"cksum":"09b4c118cf70537b452badf875f4f5b5bf68de389d9f7c239be64914dfab7166","features":{},"yanked":false,"pubtime":"2026-11-22T16:14:21Z"}
 {"name":"bezel-zed-ztracing-macro","vers":"0.3.31+zed.e4a373","deps":[],"cksum":"a6703547721cb0ea2b932671bac3b7fbe3477f2a7aff67281ef882da653d3a20","features":{},"yanked":false,"pubtime":"2026-11-28T12:10:35Z"}
 {"name":"bezel-zed-ztracing-macro","vers":"0.3.32+zed.e4a373","deps":[],"cksum":"637b2980ef44fe1353e9c65e13d6f2b62423a551d52d775434bf9f48d124483f","features":{},"yanked":false,"pubtime":"2026-11-28T15:22:29Z"}
+{"name":"bezel-zed-ztracing-macro","vers":"0.3.33+zed.e4a373","deps":[],"cksum":"008723401767c5874fb299487bc16c7f7edc76aa87b4a9c0f631ff9ad4c5153d","features":{},"yanked":false,"pubtime":"2026-11-28T18:17:51Z"}
