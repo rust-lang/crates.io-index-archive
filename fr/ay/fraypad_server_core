@@ -1,0 +1,1 @@
+{"name":"fraypad_server_core","vers":"0.4.0","deps":[{"name":"fraypad_protocol","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"60a588d5f5b88d3984956bec4f496b47e7e7f6f4f91f918bdb85c8fe8f3e9fbf","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T17:45:38Z"}
