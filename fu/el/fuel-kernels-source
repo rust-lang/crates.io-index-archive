@@ -21,3 +21,4 @@
 {"name":"fuel-kernels-source","vers":"0.59.0","deps":[],"cksum":"ebfb1a2d517eeaca5e2c7cc2f840196308125c6f74f844a5dee89aea4a8a4906","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-27T10:14:42Z"}
 {"name":"fuel-kernels-source","vers":"0.60.0","deps":[],"cksum":"8763df7a396f5cb6d5b7f89d91fe680fb755b709cc921e69d19a0f4221bcdc90","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T04:18:49Z"}
 {"name":"fuel-kernels-source","vers":"0.61.0","deps":[],"cksum":"b134a810f4e57ceabb36a4551acb9a8a947e3bb5fec3f9d6b516eef53ab8891f","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T14:54:49Z"}
+{"name":"fuel-kernels-source","vers":"0.61.1","deps":[],"cksum":"c58f09467bbb06b09abdd3bc1122da938c6f8aa5d13c73e0cc7861a7bce5b92a","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:40:56Z"}
