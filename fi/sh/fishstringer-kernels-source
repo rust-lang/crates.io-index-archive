@@ -20,3 +20,4 @@
 {"name":"fishstringer-kernels-source","vers":"0.12.2","deps":[],"cksum":"6a86d0a8509e7b7f95397e2f9b31ecb239b00e94a944bb0d0f1c7d4c721a006f","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-27T23:50:21Z"}
 {"name":"fishstringer-kernels-source","vers":"0.13.0","deps":[],"cksum":"9c08936d90cf76203d5cbf630a8f03bf83a828e49955a29444017197512a6e59","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T01:30:04Z"}
 {"name":"fishstringer-kernels-source","vers":"0.14.0","deps":[],"cksum":"b7cc93604fce4f16438261826b10ee709189d90ba1c76688e1d8060deee4a240","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T11:07:55Z"}
+{"name":"fishstringer-kernels-source","vers":"0.15.0","deps":[],"cksum":"4653f46ecb613f2b535f6143493c26b0a6f59ccdcec37644d8c41088d3a53f21","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T18:54:00Z"}
