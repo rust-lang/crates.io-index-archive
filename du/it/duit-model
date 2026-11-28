@@ -1,0 +1,1 @@
+{"name":"duit-model","vers":"0.1.0","deps":[{"name":"hashbrown","req":"^0.17.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"eb043b72455cff36ee3bb82a2be97637f2969638da645c7a1eb748960588b5fa","features":{},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-11-28T15:31:26Z"}
