@@ -7,3 +7,4 @@
 {"name":"zconv","vers":"0.4.1","deps":[],"cksum":"dd6be639bafc8f7b710017c27935d88b0aba3705568067d16a6d2e774e27a022","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-21T12:09:03Z"}
 {"name":"zconv","vers":"0.4.2","deps":[],"cksum":"c61e2bc77cc75af121879c7423c53932383b816c829983e0c5129cfc8a30fbe2","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T08:38:27Z"}
 {"name":"zconv","vers":"0.4.3","deps":[],"cksum":"fc23c5a71bbfc68bd0560fee6f71e9930ccbaf9b4d271b3b59525c25ca5a7dbb","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T12:54:00Z"}
+{"name":"zconv","vers":"0.4.4","deps":[],"cksum":"db0221ce2d116b72de2a116ca31346317ccf72b2787e6cd760050f2f9d0dc402","features":{"default":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-11-28T20:08:13Z"}
