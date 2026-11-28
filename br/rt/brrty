@@ -57,3 +57,4 @@
 {"name":"brrty","vers":"0.1.26","deps":[],"cksum":"b212fc150a1b32370532af11d720de2b392ce9e39f86c755b95d225ee5c445c7","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-28T18:24:00Z"}
 {"name":"brrty","vers":"0.1.27","deps":[],"cksum":"81d7ac8e127c3f14ece456c5244d325fbde860d0ba7ff152d0f71b0a533b6c94","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-28T19:53:26Z"}
 {"name":"brrty","vers":"0.1.28","deps":[],"cksum":"81c3e6421a33d663ae8504a74d42adb25b5ff752c05f218f2056325e70477bcb","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-28T21:52:44Z"}
+{"name":"brrty","vers":"0.1.29","deps":[],"cksum":"d483c51e10fb707aa153df0e3f5b996f493c487807c08d10509826d638a0745c","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-28T23:37:54Z"}
