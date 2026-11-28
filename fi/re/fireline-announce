@@ -15,3 +15,4 @@
 {"name":"fireline-announce","vers":"0.13.0","deps":[],"cksum":"1bbe33bf9e0ce5f566ec00c20e8f0a55a1a0c72aa603d3ad04e94433b3fb1500","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-27T22:34:27Z"}
 {"name":"fireline-announce","vers":"0.14.0","deps":[],"cksum":"da9878b9823a813bfb0c80b28514d6c49fe4f5f1cbd62d7f4e032f0185fc36f8","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T01:24:08Z"}
 {"name":"fireline-announce","vers":"0.14.1","deps":[],"cksum":"82c6d6a48939c9bfc64f2b2f35a75c935d1241b4a765cd838ed13b5ba4d39366","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T11:06:55Z"}
+{"name":"fireline-announce","vers":"0.14.2","deps":[],"cksum":"d36c734837642951ed9f0e2723bb16e9fd900dabb930d83e868497fa612f0ba2","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T18:11:52Z"}
