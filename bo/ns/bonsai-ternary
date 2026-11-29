@@ -8,3 +8,4 @@
 {"name":"bonsai-ternary","vers":"0.1.7","deps":[],"cksum":"9306c275dc084117362954445234f7a23c922f9d9db6191876d4396b4b36aba7","features":{},"yanked":false,"rust_version":"1.101","pubtime":"2026-11-27T21:16:40Z"}
 {"name":"bonsai-ternary","vers":"0.1.8","deps":[],"cksum":"911deb7f067ed129decbfd5a64745c6b403365fa52c1b8b8c53f28830fbaa65e","features":{},"yanked":false,"rust_version":"1.101","pubtime":"2026-11-28T08:13:45Z"}
 {"name":"bonsai-ternary","vers":"0.1.9","deps":[],"cksum":"42033361c0a92743d59b9b668044fc4c4196bf30a37f734b0df371cc294f8a64","features":{},"yanked":false,"rust_version":"1.101","pubtime":"2026-11-28T20:09:10Z"}
+{"name":"bonsai-ternary","vers":"0.1.10","deps":[],"cksum":"8c4c3b8fefc200983893328c163d2b0536bedf15b848ec8ad4ac7b04fd9ff1ad","features":{},"yanked":false,"rust_version":"1.101","pubtime":"2026-11-29T10:29:36Z"}
