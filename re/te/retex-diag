@@ -24,3 +24,4 @@
 {"name":"retex-diag","vers":"2.6.1","deps":[],"cksum":"172517b135de2b7d7926860393eb0b8349f26d631c04fc9a699006afeedd9e45","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T03:53:31Z"}
 {"name":"retex-diag","vers":"2.6.2","deps":[],"cksum":"71786bbcd3d06bb2960f8ce4c3f9333a37f00622293ee6a8992232f9aaedfc94","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T08:55:22Z"}
 {"name":"retex-diag","vers":"2.6.3","deps":[],"cksum":"c1dfd042838a24f5bf514852471645026a29b9b8b65c1e66a1c9a9a8fdbb6861","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:11:28Z"}
+{"name":"retex-diag","vers":"2.7.0","deps":[],"cksum":"15a61396e010776bd1dc59814bb10554c7a3379f03731f1f21b4fd717154ef8f","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-29T11:14:41Z"}
