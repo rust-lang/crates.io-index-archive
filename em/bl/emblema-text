@@ -15,3 +15,4 @@
 {"name":"emblema-text","vers":"0.4.1","deps":[],"cksum":"eb8abdda9c3bb5963ee53d963bb36b03b072eef9552a5469c60cbc15799d728a","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-22T17:15:24Z"}
 {"name":"emblema-text","vers":"0.4.2","deps":[],"cksum":"a02c6c83c6823b3b97f459be438f7d4d0fffae42836ee05f3c792c57e7994570","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-22T18:49:58Z"}
 {"name":"emblema-text","vers":"0.4.3","deps":[],"cksum":"ba717619c363b9c364734417357b04f7e2af7535b01492dc4bab01172e4d956b","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-26T05:52:54Z"}
+{"name":"emblema-text","vers":"0.4.4","deps":[],"cksum":"f8c0cbab3922548a61b89292dcccd611eb729b5d287e387d2c19506b3a631d91","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T00:58:48Z"}
