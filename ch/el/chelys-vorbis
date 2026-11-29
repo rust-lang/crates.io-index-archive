@@ -1,0 +1,1 @@
+{"name":"chelys-vorbis","vers":"0.0.1","deps":[{"name":"chelys-core","req":"^0.0.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b7e70bc5f527afa29b87654362f44fe0999a8b968f13934bf07645955faa7c52","features":{"unstable":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T19:18:27Z"}
