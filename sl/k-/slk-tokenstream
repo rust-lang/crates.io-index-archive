@@ -12,3 +12,4 @@
 {"name":"slk-tokenstream","vers":"0.6.0","deps":[],"cksum":"cd8825817434815b9a1746dc5d5eb51d49594de8f06e136305fd59cef1149fa8","features":{},"yanked":false,"pubtime":"2026-11-12T04:12:27Z"}
 {"name":"slk-tokenstream","vers":"0.6.1","deps":[],"cksum":"387a86477d425983aeb021b6312ca406537fe2854e131c8912b07ac451c94cbb","features":{},"yanked":false,"pubtime":"2026-11-29T18:34:40Z"}
 {"name":"slk-tokenstream","vers":"0.6.2","deps":[],"cksum":"aa0d72fae43d72c8c933ad9321b9892b7335f60b59ee4078c4f101fd22a8511e","features":{},"yanked":false,"pubtime":"2026-11-29T18:40:12Z"}
+{"name":"slk-tokenstream","vers":"0.6.3","deps":[{"name":"rand","req":"^0.10.4","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"b41dea99920d7ae31fbb1b170f5c11be75eb23aac976f71e079eda3aca017c27","features":{},"yanked":false,"pubtime":"2026-11-29T19:28:42Z"}
