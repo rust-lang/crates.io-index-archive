@@ -2,3 +2,4 @@
 {"name":"quickjs-regexp","vers":"0.6.1","deps":[],"cksum":"5b0e14204e9cefd8a09deb4b000247140dc06ebb9d6cc895d55f1411ed400b05","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-27T07:45:31Z"}
 {"name":"quickjs-regexp","vers":"0.7.0","deps":[],"cksum":"886f0181e74077f0a88a300de7295f63816a21214ffcaaec9a487b65b2bdc293","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T14:39:30Z"}
 {"name":"quickjs-regexp","vers":"0.8.0","deps":[],"cksum":"518aedaa47c6ffb25776802dca2d9e052aa6bb56400c32cefc1ee48bf421d312","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T06:18:25Z"}
+{"name":"quickjs-regexp","vers":"0.9.0","deps":[],"cksum":"2428af2dabd34096e8dd20ca7e25de3b06be311e6bad972a9cbfb12f50180617","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T07:24:32Z"}
