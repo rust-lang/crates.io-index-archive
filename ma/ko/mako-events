@@ -39,3 +39,4 @@
 {"name":"mako-events","vers":"0.45.0","deps":[],"cksum":"d427a49a5c069a24e9ae7a5d68de70dab1793604175256d8440b8bfaebf293f4","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-21T23:14:29Z"}
 {"name":"mako-events","vers":"0.46.0","deps":[],"cksum":"fefb2eb8b47964933d972a192ec37bfca4d816e978a8af6ebf62153c0bfda81f","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-22T08:11:18Z"}
 {"name":"mako-events","vers":"0.47.0","deps":[],"cksum":"437866dc4bffcf71c99d79d60d02817c475868d2d07513c2afd241834b4cdcdc","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-25T23:49:25Z"}
+{"name":"mako-events","vers":"0.48.0","deps":[],"cksum":"7545776ce923d71e1a3934b9a5c7419974ac1abc5bb92e227e84c5d13269d9a8","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-29T07:12:35Z"}
