@@ -12,3 +12,4 @@
 {"name":"giong-proto","vers":"1.5.5","deps":[],"cksum":"9bd778ddcae10094f8da4464d30a00348fe985b777813927059b6485aa65c369","features":{},"yanked":false,"rust_version":"1.80","pubtime":"2026-11-27T21:10:22Z"}
 {"name":"giong-proto","vers":"1.5.6","deps":[],"cksum":"3603721a15557308e0e905fba5bf8e42daff37f824ad4f9421a15fc0a43547ab","features":{},"yanked":false,"rust_version":"1.80","pubtime":"2026-11-28T02:18:40Z"}
 {"name":"giong-proto","vers":"1.5.7","deps":[],"cksum":"797dae8a24e2f12f30bac89efe0f6be6ccb34f899ee19dcafbcd66dd38fe8a17","features":{},"yanked":false,"rust_version":"1.80","pubtime":"2026-11-28T07:43:27Z"}
+{"name":"giong-proto","vers":"1.6.0","deps":[],"cksum":"a0b181df0c4e850c31ed1c3f54d5053b28bc07a4016c5f3f430c695e4c6a65d4","features":{},"yanked":false,"rust_version":"1.80","pubtime":"2026-11-29T03:44:34Z"}
