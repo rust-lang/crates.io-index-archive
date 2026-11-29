@@ -1,0 +1,1 @@
+{"name":"litz-asm","vers":"0.13.0","deps":[{"name":"litz-8051","req":"^0.13","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"60c3840331a990270b886e48d9d00f490e15122c4d85e08c290505f5b21e1e00","features":{},"yanked":false,"pubtime":"2026-11-29T14:19:00Z"}
