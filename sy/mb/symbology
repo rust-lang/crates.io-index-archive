@@ -1,1 +1,2 @@
 {"name":"symbology","vers":"0.2.0","deps":[],"cksum":"d008b1049d57fc410da4607631f8e413a7bff4dd250b8ca4b033ba5adf8bc6a2","features":{"decode":[],"default":["decode"]},"yanked":false,"pubtime":"2026-11-13T06:09:52Z"}
+{"name":"symbology","vers":"0.3.0","deps":[],"cksum":"49b6447bb22ae1dd2846dc3f5f607e22f8a59280647b93f0d017538b2828a8b2","features":{"decode":[],"default":["decode"]},"yanked":false,"pubtime":"2026-11-29T16:57:29Z"}
