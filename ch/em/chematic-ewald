@@ -137,3 +137,4 @@
 {"name":"chematic-ewald","vers":"1.2.4","deps":[],"cksum":"12bcd57f0f1486deefeb5a3036342bf63390c1149302765a76fcb4ee70353682","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-23T11:26:56Z"}
 {"name":"chematic-ewald","vers":"1.2.5","deps":[],"cksum":"7e0037cbd72582f09c19f92a997ef9d41400f0604c11bc09e190b89cf406a8e5","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-26T01:15:42Z"}
 {"name":"chematic-ewald","vers":"1.2.6","deps":[],"cksum":"6570af2371fb5fbf242a04d5d1aba64433ff68ec9285136ca6caf7d26a10ebb8","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:43:44Z"}
+{"name":"chematic-ewald","vers":"1.2.7","deps":[],"cksum":"0d0ecc63fef2bb9b1bf2da666a065c5ac4b0957fd494aa00b5c657e4b1545716","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-29T04:45:25Z"}
