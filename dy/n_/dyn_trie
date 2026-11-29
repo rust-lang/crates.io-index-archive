@@ -47,3 +47,4 @@
 {"name":"dyn_trie","vers":"7.4.0","deps":[],"cksum":"057a2908a911ce5ec8f79ef8090bcff883a8b65bfcad913860198c292a4885ca","features":{"rh-aide-tests":[],"rh-uc-tests":[]},"yanked":false,"pubtime":"2026-11-22T21:33:51Z"}
 {"name":"dyn_trie","vers":"8.0.0","deps":[],"cksum":"9c63250de67a43e1fa013e5c9d74d8901f3811a1df3c874beb81e05c25dedfc2","features":{"rh-aide-tests":[],"rh-uc-tests":[]},"yanked":false,"pubtime":"2026-11-28T20:49:58Z"}
 {"name":"dyn_trie","vers":"9.0.0","deps":[],"cksum":"e635f45ca85bb31a58179d218c1caf30f7b751df591f1de51dce24f6df89bbc3","features":{"rh-aide-tests":[],"rh-uc-tests":[]},"yanked":false,"pubtime":"2026-11-29T19:29:12Z"}
+{"name":"dyn_trie","vers":"9.0.1","deps":[],"cksum":"c1f78f2954ef50d844e1fbfe8527d7a01dbfa006831b5139832793d5c92ec866","features":{"rh-aide-tests":[],"rh-uc-tests":[]},"yanked":false,"pubtime":"2026-11-29T20:35:12Z"}
