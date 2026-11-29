@@ -6,3 +6,4 @@
 {"name":"mgui-i18n","vers":"0.6.0","deps":[],"cksum":"c535c0211ac070336894e19be0c2cad870ec5ce6218b0b596f51ad481c9249e1","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-24T14:41:08Z"}
 {"name":"mgui-i18n","vers":"0.7.0","deps":[],"cksum":"f319ab9a593922430c392f014ee5a1230a6bb2343701e8d23686286c4bf63771","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-27T08:12:50Z"}
 {"name":"mgui-i18n","vers":"0.8.0","deps":[],"cksum":"0ff9ac0a5ba948070ca905858d300c3d7dcbd1e75577105690de23c5ac91172b","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-28T17:05:09Z"}
+{"name":"mgui-i18n","vers":"0.9.0","deps":[],"cksum":"02912d38d372b72133a4409b9cad7d5c2c7001171e7d0d22e825b20180d30a1f","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-29T09:47:29Z"}
