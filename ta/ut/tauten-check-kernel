@@ -6,3 +6,4 @@
 {"name":"tauten-check-kernel","vers":"0.1.0","deps":[],"cksum":"9ae431d0533ee7bce75b941102eda0c1a0db4931c5b6a6ec4143254a34cd5862","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-21T23:00:04Z"}
 {"name":"tauten-check-kernel","vers":"0.2.0","deps":[],"cksum":"fe942fc4b35a3a6e6b3832a268b6a88f1edb9c19d386671adabb912ebb2b0281","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-22T04:13:44Z"}
 {"name":"tauten-check-kernel","vers":"0.2.1","deps":[],"cksum":"4fff8692dcd936856590406550069a22aad33786954f0c3e603141a679ba7c7e","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-29T04:22:19Z"}
+{"name":"tauten-check-kernel","vers":"0.2.2","deps":[],"cksum":"c614b0c9069222bf712ed653a388e6a99cee07f8c975cb7277768ccbd532f1ef","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-29T05:40:29Z"}
