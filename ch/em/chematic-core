@@ -155,3 +155,4 @@
 {"name":"chematic-core","vers":"1.2.4","deps":[],"cksum":"e7a0d46d2dd92a2f9d46f9bc496b207179aef15d1b80a9b2e53a744ad82f7e31","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-23T11:19:09Z"}
 {"name":"chematic-core","vers":"1.2.5","deps":[],"cksum":"f7130019b611236dd9abcea6989770645568e694a6993c5a4d6f48594bbdf52b","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-26T00:30:39Z"}
 {"name":"chematic-core","vers":"1.2.6","deps":[],"cksum":"1312a19af095a9a71f2bb49ca1b6c4f54f5a6ae0f43a704c2f25897ba9674779","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:35:25Z"}
+{"name":"chematic-core","vers":"1.2.7","deps":[],"cksum":"12c1aaa7330bb6c1bde348d8636451298d8b4be39e1b0bc614a2e07d49f9a81d","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-29T04:37:47Z"}
