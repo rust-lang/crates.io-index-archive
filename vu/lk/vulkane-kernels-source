@@ -26,3 +26,4 @@
 {"name":"vulkane-kernels-source","vers":"0.34.3","deps":[],"cksum":"02da04b35be1dde22b9713974542e37e9faa063003f4c97ebfe969a9b4c17ffc","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T17:55:11Z"}
 {"name":"vulkane-kernels-source","vers":"0.35.0","deps":[],"cksum":"a0d7be84976a21cf74e6976d513b7b855dbf739eb1b1c9dcc4feda10487554cd","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T19:39:10Z"}
 {"name":"vulkane-kernels-source","vers":"0.35.1","deps":[],"cksum":"944c6286b82f99ebbab041cb024c35524b6eaafb0b077fce9cdb90c3b772d289","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T20:32:00Z"}
+{"name":"vulkane-kernels-source","vers":"0.36.0","deps":[],"cksum":"f9128f7755c55b38534ab273f858db23e1b2192272e5f6c0466e1e18a178b4de","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T01:31:31Z"}
