@@ -1,0 +1,1 @@
+{"name":"pcre2-oxide-sys","vers":"0.1.0","deps":[{"name":"pcre2-oxide","req":"=0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"99a549c8736415297646df618da4248a3c7acec041cb69bc596e6eec1b70568d","features":{"msvcrt":[],"unittest":[]},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-29T22:41:10Z"}
