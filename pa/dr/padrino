@@ -1,2 +1,3 @@
 {"name":"padrino","vers":"0.1.0","deps":[],"cksum":"b6161332b4b6ad27df4f977de18732b922b0890e26f0ccce1516682c8d080370","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-27T18:21:51Z"}
 {"name":"padrino","vers":"0.2.0","deps":[],"cksum":"3f37c2e64a1f3cbb19f67f634bbf5dd69f9d565c6f0a51830a173c96994a24f2","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T09:49:27Z"}
+{"name":"padrino","vers":"0.3.0","deps":[],"cksum":"4c57dc56cc2777307ce1a6cfb765a0ad7bfeea4febdcaa438e7925abe9b2019c","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T10:11:45Z"}
