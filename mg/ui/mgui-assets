@@ -6,3 +6,4 @@
 {"name":"mgui-assets","vers":"0.6.0","deps":[],"cksum":"3ee56f5058e51c255d25f4e5958e203c1046bdc57decbbb6274ab54a5bc109e1","features":{"default":["icons"],"icons":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-24T14:40:50Z"}
 {"name":"mgui-assets","vers":"0.7.0","deps":[],"cksum":"61404077b0383d463ed5022effa773087ce49d50456da84499a6664a064f5d8e","features":{"default":["icons"],"icons":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-27T08:12:43Z"}
 {"name":"mgui-assets","vers":"0.8.0","deps":[],"cksum":"c91a662a2a3db21b52272ab10c671ce52919a98f59055d3eb0bd162cfc5562a2","features":{"default":["icons"],"icons":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-28T17:05:05Z"}
+{"name":"mgui-assets","vers":"0.9.0","deps":[],"cksum":"d0c209db8ba51d92c28d906c9b006008386f1ef13cc82099cb06d53ead157bf5","features":{"default":["icons"],"icons":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-29T09:47:24Z"}
