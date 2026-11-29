@@ -23,3 +23,4 @@
 {"name":"retex-mp","vers":"2.6.1","deps":[],"cksum":"f61ca9a0c11964737f994a4e9afaa943f5273b009304e440ee00da6fbc8e52d2","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T03:53:35Z"}
 {"name":"retex-mp","vers":"2.6.2","deps":[],"cksum":"29eee840d941f2e89ed2bc50ad51997afa4189d1483367038fdc85a0b0cdc2de","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T08:55:26Z"}
 {"name":"retex-mp","vers":"2.6.3","deps":[],"cksum":"32d8c04ce9fe770eb5835d229e181be40d01bfb6c15127fc1cbd0bed4ca2b3c4","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:11:32Z"}
+{"name":"retex-mp","vers":"2.7.0","deps":[],"cksum":"d913f7377cbade021da635b0e48b8917c9b52bfbe3d8c57d2b2c1e7eaac5c678","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-29T11:14:44Z"}
