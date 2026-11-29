@@ -1,0 +1,1 @@
+{"name":"f-office-xml","vers":"0.1.0","deps":[{"name":"quick-xml","req":"^0.42","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"595d26e56b1042a5a9f05c0dd014a8faa262045190e3f8d157cd757748e1195a","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-29T20:31:42Z"}
