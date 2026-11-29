@@ -8,3 +8,4 @@
 {"name":"cow2","vers":"0.2.4","deps":[],"cksum":"73a6c8a7af94301505e012d9d770253532c60c8a3a65b2b68c4502bb3615ef77","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2025-05-31T09:03:07Z"}
 {"name":"cow2","vers":"0.2.5","deps":[],"cksum":"a40f853f7c73556923f7256c241e6306044378f9dc364614513037211b474364","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2025-06-01T02:04:21Z"}
 {"name":"cow2","vers":"0.2.6","deps":[],"cksum":"6e723fe3dedc41bab12ad15d086ddec15123753f6c5150c30c668090f4c3310d","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2025-06-01T02:10:02Z"}
+{"name":"cow2","vers":"0.2.7","deps":[],"cksum":"3208c108d2b76bd9bd9413da34c6f2e9b5cb29b0b7922803c8998ddb16139f53","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-11-29T00:09:58Z"}
