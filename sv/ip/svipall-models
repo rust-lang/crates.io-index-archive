@@ -20,3 +20,4 @@
 {"name":"svipall-models","vers":"2.6.0","deps":[],"cksum":"85b62aad07d166ac012fc82575053fb07ac6d2029def88bb5a8f2fe01ed6f6c2","features":{},"yanked":false,"pubtime":"2026-11-29T02:53:30Z"}
 {"name":"svipall-models","vers":"2.7.0","deps":[],"cksum":"29f3bbfd6756fe2641ef9c36088cd257dc482ff518a8a4bdf5c809ae1df60a4d","features":{},"yanked":false,"pubtime":"2026-11-29T18:49:14Z"}
 {"name":"svipall-models","vers":"2.8.0","deps":[],"cksum":"f151cabd66bbeda7d9cfb34b5ea2a19a563230f976739761636e09758cbe6ea0","features":{},"yanked":false,"pubtime":"2026-11-29T20:09:44Z"}
+{"name":"svipall-models","vers":"2.9.0","deps":[],"cksum":"2adfc0b75d81caa045c424468c21cfa4f1fc9c0f4f7fcd70f67df2bb1afe054c","features":{},"yanked":false,"pubtime":"2026-11-29T21:21:47Z"}
