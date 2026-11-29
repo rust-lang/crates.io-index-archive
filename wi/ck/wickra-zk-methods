@@ -6,3 +6,4 @@
 {"name":"wickra-zk-methods","vers":"0.2.0","deps":[],"cksum":"9fb28da6394fb3920cb82fd47e053386a08a8c2aca1423706f1cd9c5ee5e9af0","features":{"default":["elf"],"elf":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-10-06T09:37:13Z"}
 {"name":"wickra-zk-methods","vers":"0.2.1","deps":[],"cksum":"be1c7c93b1bf31cf14617ae17ad59d3966c5e640ec7c489fd20088ebbb30403e","features":{"default":["elf"],"elf":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-10-28T12:35:46Z"}
 {"name":"wickra-zk-methods","vers":"0.2.2","deps":[],"cksum":"adacba54bc31053e2f8e7a516f52441bf01f31c30469ae07d87e47011cc1eb47","features":{"default":["elf"],"elf":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-27T04:28:37Z"}
+{"name":"wickra-zk-methods","vers":"0.2.3","deps":[],"cksum":"94ca98a77502930ffccdc1a02f34c6b3e439b6f9de286fa07d300b88a01c57da","features":{"default":["elf"],"elf":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-29T00:53:02Z"}
