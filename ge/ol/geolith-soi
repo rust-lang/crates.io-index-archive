@@ -1,0 +1,1 @@
+{"name":"geolith-soi","vers":"0.1.0","deps":[{"name":"geo","req":"^0.33.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"geolith-geo"}],"cksum":"76a68a07419d702a7a6cc8a6be3180992071801f9f4386cfed84f9d30f17644d","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-29T23:55:57Z"}
