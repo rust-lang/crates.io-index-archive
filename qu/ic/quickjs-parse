@@ -8,3 +8,4 @@
 {"name":"quickjs-parse","vers":"0.8.0","deps":[],"cksum":"6e3e1b6712f0d4f5d1fd5d06b220457b3a4bb8a9c36e8cfc78ff42aa041af8ec","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T06:17:59Z"}
 {"name":"quickjs-parse","vers":"0.9.0","deps":[],"cksum":"3f72441695323ae8508db437388f5c71a2b764f32bd1015859caaa61a0dba852","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T07:24:07Z"}
 {"name":"quickjs-parse","vers":"0.10.0","deps":[],"cksum":"b29f0217ff61ceb5e7f8655c5418d4e0b4131e943c582ac574d58cdb01283138","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T10:55:13Z"}
+{"name":"quickjs-parse","vers":"0.10.1","deps":[],"cksum":"735b7daf14f106dcfe040091d60072a4f49263b1c8fc60b88d990c919df9bf15","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T11:07:38Z"}
