@@ -6,3 +6,4 @@
 {"name":"dreamer-domain","vers":"0.14.0","deps":[],"cksum":"037f60a87f8cbb41699dba3a9ed04d13498ab2a3afdecb7af2fbaa86ce82b9b0","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-27T19:16:32Z"}
 {"name":"dreamer-domain","vers":"0.15.0","deps":[],"cksum":"e4ae80267589de3191df075ab09d37dadfa34481196b311c5e771dd23a6b4951","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-28T16:06:31Z"}
 {"name":"dreamer-domain","vers":"0.15.1","deps":[],"cksum":"419d7baa8436cd1b3db1bb0b7fe49e1594a89af1abcf524457e8a4f5601bd531","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-29T10:59:41Z"}
+{"name":"dreamer-domain","vers":"0.15.2","deps":[],"cksum":"0749d29aee5220377b9ffd8baed1d5549c038844a3ba21b704dc713d027c8bf4","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-29T23:04:49Z"}
