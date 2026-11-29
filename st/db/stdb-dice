@@ -1,0 +1,1 @@
+{"name":"stdb-dice","vers":"0.3.0","deps":[{"name":"spacetimedb","req":"^2.14","features":["unstable"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"324a7497ee738085222ece6fe586e7f0e824f9a40e5d582b58176d46dfd5ef05","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-11-29T07:57:58Z"}
