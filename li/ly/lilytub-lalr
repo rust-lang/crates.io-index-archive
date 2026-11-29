@@ -1,2 +1,3 @@
 {"name":"lilytub-lalr","vers":"0.1.0","deps":[],"cksum":"f882b9fdf87f7c5d3a5dd2139a8cb82ae5efcb63cd4d1c724293013a3254212a","features":{},"yanked":false,"pubtime":"2026-11-28T20:04:41Z"}
 {"name":"lilytub-lalr","vers":"0.1.1","deps":[],"cksum":"77dad967470de72a7a13539559d4c475292ebd1ceba181eba40900d70b6937e7","features":{},"yanked":false,"pubtime":"2026-11-28T21:18:31Z"}
+{"name":"lilytub-lalr","vers":"0.1.2","deps":[],"cksum":"920b12aa7b258b896f97ffb6ad24f3139a6a794d100896ce16d47b0910ff1474","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-11-29T14:30:38Z"}
