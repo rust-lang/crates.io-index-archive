@@ -14,3 +14,4 @@
 {"name":"litz-radio","vers":"0.9.1","deps":[],"cksum":"3e31bc21b9ab32938825ee2405e7d46d190938ad096cc476eef2fa2977ff404d","features":{},"yanked":false,"pubtime":"2026-11-28T04:56:17Z"}
 {"name":"litz-radio","vers":"0.10.0","deps":[],"cksum":"03bf358c97bb5a6f3b7f8afd275c469f667f3b62f9ba6dccb0d3c2d9e62da5d8","features":{},"yanked":false,"pubtime":"2026-11-28T15:06:09Z"}
 {"name":"litz-radio","vers":"0.10.1","deps":[],"cksum":"b466bd6709881dc2a08b02a6903262ebcc0aceff11507bdda4596977214bef9c","features":{},"yanked":false,"pubtime":"2026-11-29T02:47:57Z"}
+{"name":"litz-radio","vers":"0.11.0","deps":[],"cksum":"550838989fe3dee846d1f8f1c81cb37699b515f64cde7dec808462e51690210e","features":{},"yanked":false,"pubtime":"2026-11-29T07:26:50Z"}
