@@ -1,0 +1,1 @@
+{"name":"sakura-touch","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(any(target_os = \"android\", target_os = \"linux\"))","kind":"normal"}],"cksum":"07b3105b03556d83ac9043ca83b565818a3d5f7b711a154078cffa9f2141b145","features":{},"yanked":false,"pubtime":"2026-11-29T07:22:19Z"}
