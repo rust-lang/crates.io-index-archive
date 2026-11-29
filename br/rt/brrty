@@ -69,3 +69,4 @@
 {"name":"brrty","vers":"0.1.38","deps":[],"cksum":"24367f390f4548bcfee5a85cd14d16a39d4784bf575b99d44b8fd515d6ccd72e","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T10:51:50Z"}
 {"name":"brrty","vers":"0.1.39","deps":[],"cksum":"13a43317a101163735dfe320df9c6c11813f7de8615f01df8abac9e361e6a8f7","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T11:52:48Z"}
 {"name":"brrty","vers":"0.1.40","deps":[],"cksum":"24a4393fe50e797cff8f88cacc9fb0c481c449cc0c26cdebd9ad9d738da327bb","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T12:44:54Z"}
+{"name":"brrty","vers":"0.1.41","deps":[],"cksum":"9599c8ebca45461857a3133bdf432028cdae33395a42683616ab9eba133a2f8f","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T14:34:37Z"}
