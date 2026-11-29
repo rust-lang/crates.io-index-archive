@@ -7,3 +7,4 @@
 {"name":"zvidlib-hevc-syntax","vers":"0.5.4","deps":[],"cksum":"3b58efbaaad813f025218aae2eb6069d5eb4d31942d55c9f6b86069dbf4e3a22","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T22:54:53Z"}
 {"name":"zvidlib-hevc-syntax","vers":"0.5.11","deps":[],"cksum":"882cf793d3db424f9020eacee9fc489e5fbe8e3feae155e896aaad8f1295f027","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T00:06:56Z"}
 {"name":"zvidlib-hevc-syntax","vers":"0.5.19","deps":[],"cksum":"cc53e368becac84e29b31d204c7f7c1a52133f39ed0c56f5de9c05147340cf76","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T00:49:00Z"}
+{"name":"zvidlib-hevc-syntax","vers":"0.5.23","deps":[],"cksum":"fc2de4cf3f3c9cd81fe19a63780901f060efad1876169e4ebfa58b0cc1a681a0","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T01:08:19Z"}
