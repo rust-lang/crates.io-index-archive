@@ -15,3 +15,4 @@
 {"name":"litz-fixture","vers":"0.10.0","deps":[],"cksum":"deb3ccc35f405447244eccf13f126f05ffa1e2344d03e6f121d0e7111cceaa0f","features":{},"yanked":false,"pubtime":"2026-11-28T15:06:23Z"}
 {"name":"litz-fixture","vers":"0.10.1","deps":[],"cksum":"20abd479a0abca7ec56d430c1bd6c01c1710e5163bc571b7d8a134e46619d109","features":{},"yanked":false,"pubtime":"2026-11-29T02:48:10Z"}
 {"name":"litz-fixture","vers":"0.11.0","deps":[],"cksum":"70650918f588be667ad94f68b8e6bc3bea6fcb02ed3416939b4ab5d789e97d8d","features":{},"yanked":false,"pubtime":"2026-11-29T07:27:03Z"}
+{"name":"litz-fixture","vers":"0.13.0","deps":[],"cksum":"ea98452e9cad2cddbfd87ba4515a9b735b541b3c14db995ed62f23b7b2bbad8f","features":{},"yanked":false,"pubtime":"2026-11-29T13:35:26Z"}
