@@ -215,3 +215,4 @@
 {"name":"http-constant","vers":"22.12.0","deps":[],"cksum":"b02ddb61e680ee92c45359ab283b965696419d9674b9449cc0bdcff02e502bf2","features":{},"yanked":false,"pubtime":"2026-11-27T04:21:55Z"}
 {"name":"http-constant","vers":"22.13.0","deps":[],"cksum":"d248f8b1b971d442ac1ef33b88f3c792a74f4a6639cc56598691593c18a28be2","features":{},"yanked":false,"pubtime":"2026-11-27T11:49:55Z"}
 {"name":"http-constant","vers":"22.14.0","deps":[],"cksum":"5082f83a80c48b683964fe591ccf43eed516ce02691f554f21b2a0772dbf65dc","features":{},"yanked":false,"pubtime":"2026-11-28T22:42:38Z"}
+{"name":"http-constant","vers":"22.14.1","deps":[],"cksum":"131ec265a85d611f2a40babb8941c8b5ffbf86c8785d95ce156310d90d239cc7","features":{},"yanked":false,"pubtime":"2026-11-29T00:31:19Z"}
