@@ -7,3 +7,4 @@
 {"name":"retex-fragments","vers":"2.6.1","deps":[],"cksum":"48ef5db46561299f3f6cc3814657bf895cd9654124abe3f51c0b0088f1d6e49a","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T03:53:32Z"}
 {"name":"retex-fragments","vers":"2.6.2","deps":[],"cksum":"9c6bddc65e898856a742dde69cc13ebc36af705636acd9d5f71704184f66449d","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T08:55:22Z"}
 {"name":"retex-fragments","vers":"2.6.3","deps":[],"cksum":"43e4211584133eac8d4873507e51263cf2b730e87a7f7f0b5a9a92d663dd5129","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-28T15:11:29Z"}
+{"name":"retex-fragments","vers":"2.7.0","deps":[],"cksum":"feb1a01766d112cfefa180081f546be57e27cc657dc145c36e0c108a0a182535","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-29T11:14:41Z"}
