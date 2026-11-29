@@ -5,3 +5,4 @@
 {"name":"cargo-mgui","vers":"0.6.0","deps":[],"cksum":"69a85f42ba3aebcf7ec531082709a4d8870425fd997242d3ff953b11498eaea7","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-24T14:53:52Z"}
 {"name":"cargo-mgui","vers":"0.7.0","deps":[],"cksum":"2674f3b557fe8b304c7411e19eaf263c6534ccfe584579bd0d8059256458b8a4","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-27T08:12:18Z"}
 {"name":"cargo-mgui","vers":"0.8.0","deps":[],"cksum":"c6ae111fd9db1f922ec91c569695a1099086772a91f6a34f974edd043e0b4c65","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-28T17:04:56Z"}
+{"name":"cargo-mgui","vers":"0.9.0","deps":[],"cksum":"fd8b1f51d1a907861d15ea7a72ac4900c17692762dd17218da6e9fe73577c3df","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-29T09:47:19Z"}
