@@ -1,0 +1,1 @@
+{"name":"stdb-services","vers":"0.3.0","deps":[{"name":"spacetimedb","req":"^2.14","features":["unstable"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"dc0a47155d99b53ddef245510400d952a53e6990afd156fb4cbc9480ea0abf7e","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-11-29T08:07:30Z"}
