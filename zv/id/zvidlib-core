@@ -6,3 +6,4 @@
 {"name":"zvidlib-core","vers":"0.5.3","deps":[],"cksum":"515ac31e8ab6fb2eb5fbe0217f4af1f21c29e7b329723dafac441ce7cd57c40a","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T22:11:53Z"}
 {"name":"zvidlib-core","vers":"0.5.4","deps":[],"cksum":"d990547478c19273361c79d767b9ce1ef860a399c9ccc9e035a224b8b69c13ef","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-28T22:54:30Z"}
 {"name":"zvidlib-core","vers":"0.5.11","deps":[],"cksum":"090aaa607b1dc976bf7fa14eb18a7f774f5f61733baa7d7bbf6b82c68d0b1857","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T00:06:33Z"}
+{"name":"zvidlib-core","vers":"0.5.19","deps":[],"cksum":"116c0f69d903f0645daaabb073747ebee7abb085881a99ff1ffcf8e3d2df29f7","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T00:48:35Z"}
