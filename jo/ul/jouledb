@@ -30,3 +30,4 @@
 {"name":"jouledb","vers":"0.21.0","deps":[],"cksum":"427ba2fe8261bb121d937200efe81a8554ee15a4e412b6648d85ed207beb6ba8","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T18:10:18Z"}
 {"name":"jouledb","vers":"0.22.0","deps":[],"cksum":"187a72a5a5ed7ea2757a4083774b6b61ea28344d2eddf1e30dfdafd37be06c7c","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T20:41:30Z"}
 {"name":"jouledb","vers":"0.23.0","deps":[],"cksum":"24b291756b95f278be4969e754730e55a261b744fe9a9a36ad3e673f4c49a9e1","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-28T22:34:04Z"}
+{"name":"jouledb","vers":"0.24.0","deps":[],"cksum":"bcafdbe352feb321413c54fa12c938aa06e6a380f3ef10bd67e5cf5acb8b6fa1","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-29T06:03:24Z"}
