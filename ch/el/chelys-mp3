@@ -1,0 +1,1 @@
+{"name":"chelys-mp3","vers":"0.0.1","deps":[{"name":"chelys-core","req":"^0.0.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"75d77940fb02287bb1e3ac6ec74f405869c14c177499d49326ca1b0085ec757b","features":{"unstable":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T19:18:27Z"}
