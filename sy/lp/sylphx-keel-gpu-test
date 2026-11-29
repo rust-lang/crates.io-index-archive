@@ -113,3 +113,4 @@
 {"name":"sylphx-keel-gpu-test","vers":"0.1.6954","deps":[],"cksum":"8e20c7d963e8b8a1259413931a81055a31ccd15b16cc05ed78579ab98f67a963","features":{},"yanked":false,"rust_version":"1.98.1","pubtime":"2026-11-28T03:51:09Z"}
 {"name":"sylphx-keel-gpu-test","vers":"0.1.6965","deps":[],"cksum":"da52e6ade00bd963d6c014269ccff5f7f24ff94ec5d652d50f04f4cc2be0bb35","features":{},"yanked":false,"rust_version":"1.98.1","pubtime":"2026-11-28T10:27:03Z"}
 {"name":"sylphx-keel-gpu-test","vers":"0.1.6982","deps":[],"cksum":"450fb8ff29c65d92880ee802c2e2e93f6c6abcc7d740793b33208bd3c91682c8","features":{},"yanked":false,"rust_version":"1.98.1","pubtime":"2026-11-28T17:20:42Z"}
+{"name":"sylphx-keel-gpu-test","vers":"0.1.6998","deps":[],"cksum":"793502c1c367bb1c09f750716d101e100cb3c3a90c1f8334901a76bf71592a69","features":{},"yanked":false,"rust_version":"1.98.1","pubtime":"2026-11-29T00:21:22Z"}
