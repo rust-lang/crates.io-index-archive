@@ -13,3 +13,4 @@
 {"name":"litz-ble","vers":"0.9.0","deps":[],"cksum":"d6fe02ced1ae603a751381496700cae2818b58d18ff1b8fb7634705f89ae99a3","features":{},"yanked":false,"pubtime":"2026-11-28T02:24:29Z"}
 {"name":"litz-ble","vers":"0.9.1","deps":[],"cksum":"4ca19132989f7578509a6707231a7661ade66ebff8f3be056f8d263a67b6ac84","features":{},"yanked":false,"pubtime":"2026-11-28T04:56:08Z"}
 {"name":"litz-ble","vers":"0.10.0","deps":[],"cksum":"94b9408492aa9e1cdb8be3f12a5afa761b06ad046ab9e6be69bc8dd9e2acf79a","features":{},"yanked":false,"pubtime":"2026-11-28T15:06:01Z"}
+{"name":"litz-ble","vers":"0.10.1","deps":[],"cksum":"c13649c6eaf60ad58df504261e429b28eb65eacdfac49e5d943f36d6a7d15739","features":{},"yanked":false,"pubtime":"2026-11-29T02:47:50Z"}
