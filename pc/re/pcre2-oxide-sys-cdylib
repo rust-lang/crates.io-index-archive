@@ -1,0 +1,1 @@
+{"name":"pcre2-oxide-sys-cdylib","vers":"0.1.0","deps":[{"name":"pcre2-oxide-sys","req":"=0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9aee66d5f6b1a660d755b42f6ac255d201ceb8d2d87c2f0da4d9b52c96904ef6","features":{"msvcrt":["pcre2-oxide-sys/msvcrt"]},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-29T22:41:17Z"}
