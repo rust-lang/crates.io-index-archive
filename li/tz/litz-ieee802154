@@ -16,3 +16,4 @@
 {"name":"litz-ieee802154","vers":"0.10.1","deps":[],"cksum":"c1478ffe047d67e56ee306a009f56f98d24dc592a963b32acdb2700dcb67b01b","features":{},"yanked":false,"pubtime":"2026-11-29T02:47:53Z"}
 {"name":"litz-ieee802154","vers":"0.11.0","deps":[],"cksum":"fa19b2e6188530d5d2be2e0e7e6aa87fa7c42784a722f8e30ed176acd529d31f","features":{},"yanked":false,"pubtime":"2026-11-29T07:26:45Z"}
 {"name":"litz-ieee802154","vers":"0.13.0","deps":[],"cksum":"6e519e29475d1a97147ba18265186fcb9beee5c32b53485445eff15df0a370f4","features":{},"yanked":false,"pubtime":"2026-11-29T13:35:09Z"}
+{"name":"litz-ieee802154","vers":"0.13.1","deps":[],"cksum":"036ed07920f17aee931eda2b33e64e71fee964e76dddd4516af326f43d87f140","features":{},"yanked":false,"pubtime":"2026-11-30T05:40:08Z"}
