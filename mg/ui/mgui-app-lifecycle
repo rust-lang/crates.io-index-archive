@@ -4,3 +4,4 @@
 {"name":"mgui-app-lifecycle","vers":"0.7.0","deps":[],"cksum":"daccc9ecb89f12c79bc983a5cd4383d0eca9e8c36c1c27ab07904785b9bf7b83","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-27T08:12:19Z"}
 {"name":"mgui-app-lifecycle","vers":"0.8.0","deps":[],"cksum":"d4c844db94c50f00585223cfdfc4fd97680a68df261fa6b78a0c4f358af36c50","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-28T17:04:57Z"}
 {"name":"mgui-app-lifecycle","vers":"0.9.0","deps":[],"cksum":"3c426041b20d2c026d5d897a4283255e563507a66fa42c536704ba2e04b66643","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-29T09:47:21Z"}
+{"name":"mgui-app-lifecycle","vers":"1.0.0","deps":[],"cksum":"d51f1cc70c37dd3bde1864b265933896445910b86417b8b4766b69efe76ec805","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-30T02:25:30Z"}
