@@ -30,3 +30,4 @@
 {"name":"sno","vers":"1.3.5","deps":[],"cksum":"be79944085a8c2341cd743b5b3404927c8ad11ee129a649bfe7f545a24477a99","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-24T02:15:15Z"}
 {"name":"sno","vers":"1.3.6","deps":[],"cksum":"d0ee82c1731551d013963d706299189f663b23e066ef3772e6017b97963f150e","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T00:16:39Z"}
 {"name":"sno","vers":"1.3.7","deps":[],"cksum":"fc9281bcb28621fde1021ae21a07aa3a49cea1de63288d33c5ebc96bd99ed714","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T04:05:25Z"}
+{"name":"sno","vers":"1.3.8","deps":[],"cksum":"00d6977044f23f090d4a242782e1a7438bb1fdc8fc8a3e8172035e776bbdf121","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-30T02:25:19Z"}
