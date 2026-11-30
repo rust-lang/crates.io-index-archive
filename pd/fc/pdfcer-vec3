@@ -50,3 +50,4 @@
 {"name":"pdfcer-vec3","vers":"0.181.0","deps":[],"cksum":"eaddbdd3a7435b7175dd124af8165765f56a71b8d89edbef1d4301532b5c057f","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-28T14:17:56Z"}
 {"name":"pdfcer-vec3","vers":"0.182.0","deps":[],"cksum":"0f1dcfba7a4a8a10f580416f4dcb9a90161a1ca3e60c41440f4e18ac1027aa12","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-29T04:47:55Z"}
 {"name":"pdfcer-vec3","vers":"0.183.0","deps":[],"cksum":"de58c03a59fd98c8fe6af28c57f95bfabccc55d73c93abeda60277b574a27f59","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-29T19:36:48Z"}
+{"name":"pdfcer-vec3","vers":"0.184.0","deps":[],"cksum":"a47e605f7dcda48a74bb7f61b2bf452f5e4868f226b3133ac1d5c317e302c109","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-30T04:17:10Z"}
