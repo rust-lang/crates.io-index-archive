@@ -11,3 +11,4 @@
 {"name":"swc_next_simd","vers":"0.7.0","deps":[],"cksum":"25203c7bff0a7983a22a223fe1ef106ea5d1a8fef073fb917c98e1ec42052c97","features":{"memchr":[]},"yanked":false,"pubtime":"2026-11-16T07:39:31Z"}
 {"name":"swc_next_simd","vers":"0.8.0","deps":[],"cksum":"5b2a1ba89a6bfbe6f7eb81a885ee3135c5d7501ff7eac734cd00fc39c9664d51","features":{"memchr":[]},"yanked":false,"pubtime":"2026-11-23T06:21:59Z"}
 {"name":"swc_next_simd","vers":"0.8.1","deps":[],"cksum":"b3ba06e01ee4c1fc66fe20aecdb9d49041602a2d0f1630fbd01b6e6596ec048d","features":{"memchr":[]},"yanked":false,"pubtime":"2026-11-23T13:27:45Z"}
+{"name":"swc_next_simd","vers":"0.9.0","deps":[],"cksum":"dbf4bd73f4c05cf92da479657022b9aa7a3a0bd788d908da3965e2f1a0b313a0","features":{"memchr":[]},"yanked":false,"pubtime":"2026-11-30T07:24:32Z"}
