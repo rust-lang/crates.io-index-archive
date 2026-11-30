@@ -16,3 +16,4 @@
 {"name":"plana-build-info","vers":"0.8.0","deps":[],"cksum":"7331a762885f75d49ddb29409e54baa9e62dbe517055485f323acef01065f886","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-11-18T19:29:02Z"}
 {"name":"plana-build-info","vers":"0.8.1","deps":[],"cksum":"023399d39b0aaf2f67d92e05f09485252d7084151bc8a2746d1fa2791dfc37e1","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-11-23T03:34:11Z"}
 {"name":"plana-build-info","vers":"0.8.3","deps":[],"cksum":"c2450fc366d90cf5afac17957da2ef110aefe67f53ca871d0e204065af33d1ca","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-11-29T06:24:28Z"}
+{"name":"plana-build-info","vers":"0.9.0","deps":[],"cksum":"8c9157204de22ab4fe4c69d1c4f0bd39a2275443b047b5db0cf1721aa2880bc3","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-11-30T02:25:45Z"}
