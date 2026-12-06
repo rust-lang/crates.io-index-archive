@@ -7,3 +7,4 @@
 {"name":"benchset","vers":"0.0.8","deps":[],"cksum":"f18baab569fa1ff561309e85aa6a8bad875265b429517e7c54060ef2d3cba4a6","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-03T10:48:54Z"}
 {"name":"benchset","vers":"0.0.9","deps":[],"cksum":"3197d8410c977d95a0af45ba0fbb07dc22f2b6ec10c10320585a28e903490409","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-11-10T22:00:20Z"}
 {"name":"benchset","vers":"0.0.10","deps":[],"cksum":"523ed04af91244fc591db657b0fb4782c18f1962b7f9f8446c415b0ab56024fb","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-06T19:00:16Z"}
+{"name":"benchset","vers":"0.0.11","deps":[],"cksum":"c55864e22b42b7e5cf45b4d4f568f177fbe51dfd0d8be4573a3b14f438ac551e","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-06T22:36:06Z"}
