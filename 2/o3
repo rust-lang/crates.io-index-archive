@@ -103,3 +103,4 @@
 {"name":"o3","vers":"0.60.0","deps":[],"cksum":"fb5a86549e2b2ffd45c36ee7d4251811e909a23c6095db4e69ad308f386ad00b","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-27T04:27:24Z"}
 {"name":"o3","vers":"0.61.0","deps":[],"cksum":"75927929e419f9f497f2f73c5e1c058b6cf46cd3125aa7261e571ffa62bfb434","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-29T11:44:45Z"}
 {"name":"o3","vers":"0.62.0","deps":[],"cksum":"648b48ea231752c4a03956e9c0c3eec34d6be6e93d38c906f919ab5bfa94e8e1","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T04:49:30Z"}
+{"name":"o3","vers":"0.63.0","deps":[],"cksum":"953b42658b5ade024b5c962c2164e2770d2edb7c1315ee9aabda222d8c92190a","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T17:17:22Z"}
