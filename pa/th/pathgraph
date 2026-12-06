@@ -55,3 +55,4 @@
 {"name":"pathgraph","vers":"0.6.0-alpha.2","deps":[],"cksum":"4ee17c099451ef22bce7abc4d56f2185ce125fb7827c635fdae7197424125f32","features":{},"yanked":false,"pubtime":"2026-11-22T20:42:34Z"}
 {"name":"pathgraph","vers":"0.5.4","deps":[],"cksum":"fa0339ec7da1cff07a80109738535e8a0e8bd3563a81b90e6fbe7343e89885bb","features":{},"yanked":false,"pubtime":"2026-11-22T21:33:56Z"}
 {"name":"pathgraph","vers":"0.6.0-alpha.3","deps":[],"cksum":"598bb3ab4732a3480ae825b7e81f143638834e85716480565e40b90ef54d24f7","features":{},"yanked":false,"pubtime":"2026-11-29T21:04:50Z"}
+{"name":"pathgraph","vers":"0.6.0-alpha.4","deps":[],"cksum":"aacebd67c1069bdc5ae4058ff795fbcf9da7af473edaffb85796146069d1984e","features":{},"yanked":false,"pubtime":"2026-12-06T22:29:25Z"}
