@@ -117,3 +117,4 @@
 {"name":"toko-tooling","vers":"0.48.7","deps":[],"cksum":"f73010a594bb118655575535a33d2eed77c88196c6deab0a1d4aa2e7bb98c4c7","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-06T09:54:02Z"}
 {"name":"toko-tooling","vers":"0.48.8","deps":[],"cksum":"c2065fbe1f87ab316b67d29455da38a22133b888db56fb51e304082acdb7ecab","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-06T10:08:27Z"}
 {"name":"toko-tooling","vers":"0.48.9","deps":[],"cksum":"4bef86971dbcd420d6e188732ee8fc63af260bb84e28b990ee5a9193a6d64825","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-06T11:04:57Z"}
+{"name":"toko-tooling","vers":"0.48.10","deps":[],"cksum":"7c6a8fc3e5b91788025956432aede358d78c406f87be90212a11a1e402caf0eb","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-06T18:26:00Z"}
