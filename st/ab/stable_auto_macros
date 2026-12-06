@@ -5,3 +5,4 @@
 {"name":"stable_auto_macros","vers":"0.1.4","deps":[],"cksum":"c3120989a06de6c1595d742cc307aa06e8f12cf48b3e344f813c61aa33d62a2f","features":{},"yanked":false,"rust_version":"1.50","pubtime":"2026-11-12T01:03:58Z"}
 {"name":"stable_auto_macros","vers":"0.3.0","deps":[],"cksum":"faf3109e2dd56e2171eeeb2c298d0deab4e68a5e0e741c947f30c8b55a0cc7f2","features":{},"yanked":false,"rust_version":"1.50","pubtime":"2026-11-14T17:09:16Z"}
 {"name":"stable_auto_macros","vers":"0.4.0","deps":[],"cksum":"7896fcbaf7ca0b003e72b1b803749f0bb2ed320d7b1a8f61e19ab63648ee4a8c","features":{},"yanked":false,"rust_version":"1.50","pubtime":"2026-11-17T00:13:07Z"}
+{"name":"stable_auto_macros","vers":"0.4.1","deps":[],"cksum":"98946c64c84b9002f49cb79b47d2f31de82ca4461d220f77c0f002afd7399d62","features":{},"yanked":false,"rust_version":"1.50","pubtime":"2026-12-06T23:56:30Z"}
