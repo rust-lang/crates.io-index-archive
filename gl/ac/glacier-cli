@@ -115,3 +115,4 @@
 {"name":"glacier-cli","vers":"0.34.0","deps":[],"cksum":"414d599e9c909cd68abbcf22477e5010c32aab3da03b6e51736c7454dbf4fb27","features":{},"yanked":false,"pubtime":"2026-12-06T16:50:46Z"}
 {"name":"glacier-cli","vers":"0.35.0","deps":[],"cksum":"e24c177d3dc20033d6b2ac2a6b0a092592a7b4e7ec4f6c30e104344d35c71ab9","features":{},"yanked":false,"pubtime":"2026-12-06T18:40:52Z"}
 {"name":"glacier-cli","vers":"0.35.1","deps":[],"cksum":"9072d59112c28fc5dbb8a54336ec42f165319412ede9a6575528f36a5dd90d5a","features":{},"yanked":false,"pubtime":"2026-12-06T19:18:51Z"}
+{"name":"glacier-cli","vers":"0.35.2","deps":[],"cksum":"5aa4c8f96ec228dcfc6c88b22d9420505de65ccc7047722c3f7c80291c61a069","features":{},"yanked":false,"pubtime":"2026-12-06T19:27:13Z"}
