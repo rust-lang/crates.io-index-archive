@@ -8,3 +8,4 @@
 {"name":"j8lockfree","vers":"0.5.1","deps":[],"cksum":"d87898d0364463f82f8c7c0e9ba38b56b70e59b9927e6fe29643d05e91dd7084","features":{},"yanked":false,"pubtime":"2026-11-23T20:10:46Z"}
 {"name":"j8lockfree","vers":"0.6.0","deps":[],"cksum":"857cb7b28f36ed6c22e968cd93025ce397f8ada87f1d9e138eed9bcf4570959c","features":{},"yanked":false,"pubtime":"2026-12-02T07:26:45Z"}
 {"name":"j8lockfree","vers":"0.6.1","deps":[],"cksum":"1489b80414de450997cdf0ef32e6ea1b8ac331ca033e7963b9dc1600df011e02","features":{},"yanked":false,"pubtime":"2026-12-07T04:42:30Z"}
+{"name":"j8lockfree","vers":"0.6.2","deps":[],"cksum":"2780b9fef4191b1d83f2513a505433990f81fddee614b05e264a35c9943ae02f","features":{},"yanked":false,"pubtime":"2026-12-07T05:20:53Z"}
