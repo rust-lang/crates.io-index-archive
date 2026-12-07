@@ -47,3 +47,4 @@
 {"name":"repame-atlas","vers":"0.3.43","deps":[],"cksum":"cd20bb143ea8bf26e5477f859323bda7b67c1c2509d16ba8ddcfb771e6ac8aa0","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-22T23:48:33Z"}
 {"name":"repame-atlas","vers":"0.3.44","deps":[],"cksum":"dee3c7edec564d5b81de5c42cbc80c7a688610ac7b2d81fad2fb40aeb48c1849","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-23T00:35:32Z"}
 {"name":"repame-atlas","vers":"0.3.45","deps":[],"cksum":"a3a3b0e22aa12b9577d7a626336ace3d57bf37bfcd1d03a653d41ebbf8a4d50f","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-30T01:59:56Z"}
+{"name":"repame-atlas","vers":"0.3.47","deps":[],"cksum":"624489e0cf5fe584a35356ac304cd4829d076f0241c7a391727471cfd962407c","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-07T04:06:42Z"}
