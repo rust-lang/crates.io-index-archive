@@ -9,3 +9,4 @@
 {"name":"f-office-hyphenate","vers":"0.4.1","deps":[],"cksum":"4404af764ff73f0be486674a17e107fa890484ca604e809943270524131ed8fa","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T05:34:45Z"}
 {"name":"f-office-hyphenate","vers":"0.4.2","deps":[],"cksum":"bed05d4ebeea7b3ae8070bb7537916dbf6ec0227ab5b5b44a98c7d6b59fb6159","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T07:29:30Z"}
 {"name":"f-office-hyphenate","vers":"0.5.0","deps":[],"cksum":"5e7945400182f03b689f3868bb89140d02ed5a9e7e8cebc3540ddb1b6790d67c","features":{"default":["extended-languages"],"extended-languages":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-07T05:27:16Z"}
+{"name":"f-office-hyphenate","vers":"0.5.1","deps":[],"cksum":"616c74c4c5d973da7e44a6613ad3107e8c65be8f6f21556b91a20f1f29028ab7","features":{"default":["extended-languages"],"extended-languages":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-07T06:20:53Z"}
