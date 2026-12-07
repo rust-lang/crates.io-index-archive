@@ -69,3 +69,4 @@
 {"name":"quickjs-parse","vers":"0.17.41","deps":[],"cksum":"e4eeed724ee8a5c5f58e320236c84f03aebc0cfb5d6981de93d6f0db8f2215ad","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T01:13:30Z"}
 {"name":"quickjs-parse","vers":"0.17.42","deps":[],"cksum":"c6f8b2261be911901ee1c2d867248b7769b6d53da7c1cdeeff5bba5cf05ed245","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T01:51:29Z"}
 {"name":"quickjs-parse","vers":"0.17.43","deps":[],"cksum":"0d0aab195227e915f018fc9b212973bcd7ddec5e0b4a9f3858b688222813e2ba","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T05:41:04Z"}
+{"name":"quickjs-parse","vers":"0.17.44","deps":[],"cksum":"67af278c4677f3470f165e266a3304ffdc58adeb0506d2a1758b28199d03c064","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T07:37:51Z"}
