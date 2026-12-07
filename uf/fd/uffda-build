@@ -8,3 +8,4 @@
 {"name":"uffda-build","vers":"0.10.9","deps":[],"cksum":"57923f20274e961108fa6bcce84238b1d2ea0665ea11b824d8f9e1aad014632c","features":{},"yanked":false,"pubtime":"2026-11-15T06:08:43Z"}
 {"name":"uffda-build","vers":"0.11.0","deps":[],"cksum":"517d7e28f7c63df022b8404a8e7632d2d2bb4c8c2b98018be84fb3f9dbad8c72","features":{},"yanked":false,"pubtime":"2026-11-29T03:34:04Z"}
 {"name":"uffda-build","vers":"0.11.1","deps":[],"cksum":"e3e28c2aeebf3980994634f8926218bf703a45ec024c19a89b2f0ed4aee1d5de","features":{},"yanked":false,"pubtime":"2026-12-06T19:34:20Z"}
+{"name":"uffda-build","vers":"0.11.2","deps":[],"cksum":"1bfc2dfda7973a32ea46903f8c994f09492264fea904aa78c028554173668a42","features":{},"yanked":false,"pubtime":"2026-12-07T01:29:24Z"}
