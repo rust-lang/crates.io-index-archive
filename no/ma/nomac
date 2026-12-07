@@ -1,0 +1,1 @@
+{"name":"nomac","vers":"0.2.1","deps":[{"name":"serde_json","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3f2fb2d7495d564555371ef5e441d230c26f7f585e69060da92b8fe634bfd848","features":{},"yanked":false,"pubtime":"2026-12-07T00:28:06Z"}
