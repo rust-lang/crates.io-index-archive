@@ -6,3 +6,4 @@
 {"name":"novomodelo","vers":"0.21.0","deps":[],"cksum":"379dcce9d9dd34d65e6137db868bdb705220a100e4b2dd81718bb1ccc7e0df22","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-17T02:33:36Z"}
 {"name":"novomodelo","vers":"0.22.0","deps":[],"cksum":"cae248c3a4b51fdf41cbaa5e9ec0258c9be12572e5c230fa03b823833302a7c7","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-24T21:07:38Z"}
 {"name":"novomodelo","vers":"0.23.0","deps":[],"cksum":"03177f95b3b97b2ecfe740236bb690fb92ba13a979a723849b5c9f4ae33463ba","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-04T04:52:36Z"}
+{"name":"novomodelo","vers":"0.23.1","deps":[],"cksum":"b28b0ad719e15ab43fb61c66f5cef6a110d02776ed430ade09f7b669ec2f4009","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T01:22:15Z"}
