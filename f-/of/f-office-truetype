@@ -8,3 +8,4 @@
 {"name":"f-office-truetype","vers":"0.4.0","deps":[],"cksum":"4ef714d372794a6384226af7cd515bed360dce0cea20275eb4ab022118b4d630","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-04T17:12:14Z"}
 {"name":"f-office-truetype","vers":"0.4.1","deps":[],"cksum":"638a21e5ee927f1aa071b626ffe5a01c23f3428fabf970d9575ff5bae06f77f3","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T05:34:49Z"}
 {"name":"f-office-truetype","vers":"0.4.2","deps":[],"cksum":"95f352e60bed19b287c909995bbb498993214b4943d1123adfe4b6e38ebaaf75","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T07:29:34Z"}
+{"name":"f-office-truetype","vers":"0.5.0","deps":[],"cksum":"070674f717961effbb044aa241fa0110641abeec399fe022636072f5971644b6","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-07T05:27:22Z"}
