@@ -226,3 +226,4 @@
 {"name":"mago-casing","vers":"1.65.0","deps":[],"cksum":"41c3dcd3dacb44454d538cd416d20bc603b1f0e448cd9f73f8a7e847acfeec65","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-05T21:41:58Z"}
 {"name":"mago-casing","vers":"1.65.1","deps":[],"cksum":"712c378a75c0a4ff3c409ee61784c18a8f364e56df607c18637c8e126a76373b","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-06T15:38:19Z"}
 {"name":"mago-casing","vers":"1.66.0","deps":[],"cksum":"d10009065e951e135326d9e30bfcb888f51e2564d3122976e92ad0253eb11c4f","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-12T18:14:30Z"}
+{"name":"mago-casing","vers":"1.66.1","deps":[],"cksum":"97f6bc4099cea63edaf7ed3f942e54adf44f1636d5a529985294609187094275","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-12T22:49:10Z"}
