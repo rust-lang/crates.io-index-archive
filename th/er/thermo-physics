@@ -3,3 +3,4 @@
 {"name":"thermo-physics","vers":"4.1.0","deps":[],"cksum":"fa91d33934fd2b73f1f0bae2e2a2ee3bdd7b02b8f8a48c7e11eda80856aa3d76","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-12T13:53:09Z"}
 {"name":"thermo-physics","vers":"4.2.0","deps":[],"cksum":"84a22819e67e34de34d1d89356ae7b0e6cfdb45c0c803249fa807e843b89c9ae","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-12T15:25:23Z"}
 {"name":"thermo-physics","vers":"4.3.0","deps":[],"cksum":"9fa0fb2c75f1df37b66a7e18abb112b8d8af5f40fb3e8bccda414e2785f203e3","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-12T23:15:14Z"}
+{"name":"thermo-physics","vers":"4.4.0","deps":[],"cksum":"f0dc2871bddf332754533a6c018547ded7b83702c1f3b9e6f750034980b145ab","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-12T23:42:09Z"}
