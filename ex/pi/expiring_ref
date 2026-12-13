@@ -40,3 +40,4 @@
 {"name":"expiring_ref","vers":"1.1.0","deps":[],"cksum":"ab224cf3f7ac6bf01332761e8db523467256c004e0cedce5ae8c803a48c43cb1","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-12-13T01:31:47Z"}
 {"name":"expiring_ref","vers":"1.2.0","deps":[],"cksum":"4b6f4c3599bdce3375e14495e0949f3ecf78a92b7f2a6e76b770bb49a885f741","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-12-13T01:41:34Z"}
 {"name":"expiring_ref","vers":"1.2.1","deps":[],"cksum":"3ad3dc0b984a5cb6df601f65359be332612b5217afcbdb013ed05ae46a64281c","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-12-13T02:10:47Z"}
+{"name":"expiring_ref","vers":"1.3.0","deps":[],"cksum":"65eb3aa17eb4c54e3a8896541655f670851a662c252445603e60c875caadada5","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-12-13T03:24:26Z"}
