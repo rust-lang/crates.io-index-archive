@@ -1,0 +1,1 @@
+{"name":"primejpeg-cli","vers":"0.1.0","deps":[{"name":"primejpeg","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1b662f8b0383cff50415f1a249fc4b258184f0444144b468c2e2a761a4e5f4f5","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T07:58:52Z"}
