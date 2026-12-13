@@ -1,0 +1,1 @@
+{"name":"assetc-mesh","vers":"0.8.0","deps":[{"name":"matma","req":"^0.3.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"27deba300a2a3aae2e1d3401d9167312c2c114d58898af9eede2c08bcfba3973","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T01:55:45Z"}
