@@ -1,0 +1,1 @@
+{"name":"flightzen-core","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"d1d0d0e1f58782adc31965989a684d8d78a8c80c0ab32527bb63be903f98257c","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T07:30:15Z"}
