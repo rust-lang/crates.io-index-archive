@@ -25,3 +25,4 @@
 {"name":"kiss-bench","vers":"0.0.45","deps":[],"cksum":"770f59eeec18dbfb72872f9162c8ab6c8be352d24696d99637c0c4183480a1eb","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-27T18:17:07Z"}
 {"name":"kiss-bench","vers":"0.0.46","deps":[],"cksum":"5ad833cda92496ee476759ef275dd555395b20fc319da767cbeb1e96d9c641c7","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T04:37:40Z"}
 {"name":"kiss-bench","vers":"0.0.47","deps":[],"cksum":"136af9ce6c48116922f991127f00e33258a269a3b671e5d4cf77d491aa3b4291","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-11T01:08:39Z"}
+{"name":"kiss-bench","vers":"0.0.48","deps":[],"cksum":"f148318eb3d12d25e57a155cb000119c3067d2a0e8f3f4a0b6b1123737e5abe2","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T04:44:50Z"}
