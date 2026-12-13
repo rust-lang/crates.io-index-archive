@@ -1,0 +1,1 @@
+{"name":"whatwg-url-parser","vers":"0.1.0","deps":[{"name":"idna","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2c21060194300dd5468696f8ae98f6562188a4ec9cd4adbf68579b724a7569c4","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-13T15:09:06Z"}
