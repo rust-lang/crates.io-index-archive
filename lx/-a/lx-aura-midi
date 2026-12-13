@@ -12,3 +12,4 @@
 {"name":"lx-aura-midi","vers":"0.17.1","deps":[],"cksum":"3438b2e89fcc8541f4a46c83ae6f436cffd47e1ec0217b157d55a5da501221a3","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-10T08:57:21Z"}
 {"name":"lx-aura-midi","vers":"0.17.2","deps":[],"cksum":"2b3057c63aa403b378224c8f94b30401a812c3e2ec693f116bfcc669838c7ea0","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-11T14:28:14Z"}
 {"name":"lx-aura-midi","vers":"0.18.0","deps":[],"cksum":"be8199f7ed5750b471cc5beba9f96fed510573b71ad02974df59eefa595eaa58","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T11:19:04Z"}
+{"name":"lx-aura-midi","vers":"0.18.1","deps":[],"cksum":"efd2897c1f8d3d3bf17b5954c92e6c657e344fdcb873a146ee31a5ea061d4644","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T17:23:16Z"}
