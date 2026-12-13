@@ -6,3 +6,4 @@
 {"name":"assetc-colors","vers":"0.7.1","deps":[],"cksum":"1e7bee5f053c00b27fb4ae4f1c586379026782a8834965efbb205ad594a421fe","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-12T00:57:22Z"}
 {"name":"assetc-colors","vers":"0.8.0","deps":[],"cksum":"af99d2d77d801a0e06d7cadce6e605442adb4047fa3929476321f2cdf4389042","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T01:26:06Z"}
 {"name":"assetc-colors","vers":"0.8.1","deps":[],"cksum":"eb8ab07d3e37563dbcbe2bcf94fbe1a036556d18c518af3c78e31488c2efb0d7","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T02:13:41Z"}
+{"name":"assetc-colors","vers":"0.8.2","deps":[],"cksum":"b9e81d6791ecd2bd67ef212ac8db64e6259c9f40b6f421c44e7ba002248fd92b","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T22:21:46Z"}
