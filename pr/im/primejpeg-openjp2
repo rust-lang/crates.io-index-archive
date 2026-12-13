@@ -1,0 +1,1 @@
+{"name":"primejpeg-openjp2","vers":"0.1.0","deps":[{"name":"primejpeg","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"481b01bfa6eb62379aef7c53ba7810f93abc5445f33cbe3bab887c5667b6f835","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T07:58:58Z"}
