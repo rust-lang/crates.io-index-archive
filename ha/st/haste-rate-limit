@@ -114,3 +114,4 @@
 {"name":"haste-rate-limit","vers":"0.131.12","deps":[],"cksum":"cb3e56a0c46bae26bc75567f6580c49b618524e9d3925c8d518814d2042cfbae","features":{},"yanked":false,"pubtime":"2026-12-12T18:43:02Z"}
 {"name":"haste-rate-limit","vers":"0.131.13","deps":[],"cksum":"3909d4ec1ab4ccaf5fc9786f10c8b03ab25107ab991c5bad5d1c1e05d3375480","features":{},"yanked":false,"pubtime":"2026-12-12T19:34:13Z"}
 {"name":"haste-rate-limit","vers":"0.131.14","deps":[],"cksum":"f612a351e714f26f27cc82bcedd27d57e020ef86fc2ce04e6bc32bfd9b4a919e","features":{},"yanked":false,"pubtime":"2026-12-12T21:10:32Z"}
+{"name":"haste-rate-limit","vers":"0.131.15","deps":[],"cksum":"77e3898e6d88ad76b337c4bd753b384f8816ef606606c838bf720eab80e56db8","features":{},"yanked":false,"pubtime":"2026-12-13T03:44:42Z"}
