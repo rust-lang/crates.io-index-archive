@@ -1,0 +1,1 @@
+{"name":"aes70-ocp1","vers":"0.1.0-alpha.2","deps":[{"name":"aes70-model","req":"=0.1.0-alpha.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1603b2f5f1cc6738eaee6be7eb21da6e529f95a6c75c7dbe0412ecf16e50b43c","features":{"test-support":[]},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-13T01:04:45Z"}
