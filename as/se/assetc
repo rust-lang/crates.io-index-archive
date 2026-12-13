@@ -8,3 +8,4 @@
 {"name":"assetc","vers":"0.7.1","deps":[],"cksum":"52c67304ad6233c593a24d47b0efcb8a3875cf9bddb9c250802535d126cc7b97","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-12T00:57:49Z"}
 {"name":"assetc","vers":"0.8.0","deps":[],"cksum":"bfff8dd83f0da4fcdbe41d1881521018a1c96fbdeb9f7db3c0254479c2642eb6","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T01:26:30Z"}
 {"name":"assetc","vers":"0.8.1","deps":[],"cksum":"c801fe3176dabab5a64fabd68556d5331fb86e5e2f34d20381b0d08e58217416","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T02:14:24Z"}
+{"name":"assetc","vers":"0.8.2","deps":[],"cksum":"ad093579ca9c25eb311765ac4d23bb6ea628b45ab54086718da6519e4c188455","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T22:22:18Z"}
