@@ -23,3 +23,4 @@
 {"name":"cverif","vers":"0.1.13","deps":[],"cksum":"96f10c06e51ef6c021d7fc90150096033c4894a430bf701ba159d171abebad27","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-09T11:43:39Z"}
 {"name":"cverif","vers":"0.1.14","deps":[],"cksum":"20e54771f405537e29be142779e2986ba0633f12100ddfe306fa3c2c64c08278","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-10T13:01:05Z"}
 {"name":"cverif","vers":"0.1.15","deps":[],"cksum":"a218cb01e4efaa56fd0b53d923e21806c9bdae12b66443090abdab9fbbf7b548","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-12T22:26:10Z"}
+{"name":"cverif","vers":"0.1.16","deps":[],"cksum":"c304fcf430e1f17dc46d14a487e3d5991c5e265b4a603766cb8d803335b956ca","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T08:07:48Z"}
