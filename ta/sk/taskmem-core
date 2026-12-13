@@ -1,0 +1,1 @@
+{"name":"taskmem-core","vers":"2.0.0","deps":[{"name":"vstd","req":"=0.0.0-2026-12-06-0432","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"06b3687936edb7c79602649d22d4037e9e4e95981f65be5f6e3ec708b417a0cb","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-13T00:04:39Z"}
