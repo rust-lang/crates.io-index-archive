@@ -1,0 +1,1 @@
+{"name":"ironside-widget","vers":"0.1.0","deps":[{"name":"ironside-types","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"72b23f9bc2be560f821ed8eb526e3bfae76e35a5bacbef15bd49294edcecefce","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-13T02:46:06Z"}
