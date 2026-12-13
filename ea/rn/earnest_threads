@@ -13,3 +13,4 @@
 {"name":"earnest_threads","vers":"0.3.9","deps":[],"cksum":"a106f441fec53affdc658cc706b9eaba8c1136f05f9f3c89caf8521fc9e25094","features":{},"yanked":false,"pubtime":"2026-12-05T10:37:58Z"}
 {"name":"earnest_threads","vers":"0.4.0","deps":[],"cksum":"3d8e5b0c00385cdc38493014e23d764061c9ab517134b5b9ac50d2244befb287","features":{},"yanked":false,"pubtime":"2026-12-06T11:56:04Z"}
 {"name":"earnest_threads","vers":"0.4.1","deps":[],"cksum":"ecb1d8ce0e3a96560b3b3f2a66e1b8a3d348b246b1e2c53598450580fe35791d","features":{},"yanked":false,"pubtime":"2026-12-07T06:38:20Z"}
+{"name":"earnest_threads","vers":"0.5.0","deps":[],"cksum":"f6a22019c9f395a376e5d53852100dcbbf99f5afd92c567ba54ef0aefe110c54","features":{},"yanked":false,"pubtime":"2026-12-13T01:17:21Z"}
