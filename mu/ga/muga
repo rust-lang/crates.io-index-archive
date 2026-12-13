@@ -7,3 +7,4 @@
 {"name":"muga","vers":"0.3.0","deps":[],"cksum":"656246212f09e77a9b1dbb647c57f7f75e48288cd25f4a18894f5f5f86d32d10","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-06-03T23:48:07Z"}
 {"name":"muga","vers":"0.5.0","deps":[],"cksum":"96c5b42476fcecb8073caeb99e7ff405ff602003989f71e489e53985186b3548","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-07-02T12:12:38Z"}
 {"name":"muga","vers":"0.6.0","deps":[],"cksum":"adeded9e590ecc018d5a7d2fbd30344f9dd423c70c6bb03d7d5eadbeb48e4c51","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-07-03T01:45:20Z"}
+{"name":"muga","vers":"0.7.0","deps":[],"cksum":"b4b71e8a859a68322a2b6dbec0b1f9a3b9c71e19a0d414318fcfa98cbecd911f","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T03:50:39Z"}
