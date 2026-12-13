@@ -80,3 +80,4 @@
 {"name":"cellix-input","vers":"0.34.4","deps":[],"cksum":"b128bf69ac425e8ccca8b2d7369a262f96d36034f1c35639339016ecc5367d28","features":{},"yanked":false,"pubtime":"2026-12-12T18:22:25Z"}
 {"name":"cellix-input","vers":"0.34.5","deps":[],"cksum":"1811bc4ef488d110a5f874a9725d6d43a9cb669837008ab83e90e04ecabcddcb","features":{},"yanked":false,"pubtime":"2026-12-12T19:53:52Z"}
 {"name":"cellix-input","vers":"0.34.6","deps":[],"cksum":"aff3030d29785bfdd7f7ed172247eda65e5060a3f045ecc3a11ac3462915d759","features":{},"yanked":false,"pubtime":"2026-12-12T23:37:58Z"}
+{"name":"cellix-input","vers":"0.35.0","deps":[],"cksum":"0c51b088689c52676314da51369b7a1ae0032ea9df7daa638625e03ae065dddc","features":{},"yanked":false,"pubtime":"2026-12-13T16:29:31Z"}
