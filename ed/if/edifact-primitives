@@ -227,3 +227,4 @@
 {"name":"edifact-primitives","vers":"0.55.4","deps":[],"cksum":"59c63f7fd491d62783b99dcb0d865c87747e4df0d65728aede98989f5e346c90","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-12T11:57:02Z"}
 {"name":"edifact-primitives","vers":"0.56.0","deps":[],"cksum":"de394157670ab769e8204b6480281b4d03e5b319510b4bd3291dcf6d345d053d","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-12T15:50:09Z"}
 {"name":"edifact-primitives","vers":"0.56.1","deps":[],"cksum":"caf1b9efe37b5a8e78feeabd9ee253774fac8d92dcf4cd17ed00c7062698d0f7","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-13T07:39:03Z"}
+{"name":"edifact-primitives","vers":"0.56.2","deps":[],"cksum":"9b70482ef2e7847b463b329ae25dc50bedb3dc8de213cca7833e05ff0de9280c","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-13T11:19:01Z"}
