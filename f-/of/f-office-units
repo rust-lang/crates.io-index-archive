@@ -16,3 +16,4 @@
 {"name":"f-office-units","vers":"0.7.1","deps":[],"cksum":"f22a99b606b43a7a5e8fadba0e6684c5a68d75b6b176f9476a93f396abfaa0f0","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T02:32:16Z"}
 {"name":"f-office-units","vers":"0.8.0","deps":[],"cksum":"026c318e5c9546a6fab2e8bc199fb67f1be935d9d18878184fda033c157b934c","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T04:42:00Z"}
 {"name":"f-office-units","vers":"0.9.0","deps":[],"cksum":"4eec4a212da896527ced08fc060eeec1c55e87bec3177c9d5523d32557835d12","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T14:16:37Z"}
+{"name":"f-office-units","vers":"0.9.1","deps":[],"cksum":"ab3a4f653a6ce0c51ba713045b11aa9dd5a6b3d37d76c81549091abac9decd4e","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T12:08:43Z"}
