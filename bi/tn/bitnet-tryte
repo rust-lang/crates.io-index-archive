@@ -15,3 +15,4 @@
 {"name":"bitnet-tryte","vers":"0.27.1","deps":[],"cksum":"dbca3c5aa4a1856e42178db6b4612446defecbc5ef2b522b2b4101c467a16f72","features":{},"yanked":false,"pubtime":"2026-12-13T03:35:58Z"}
 {"name":"bitnet-tryte","vers":"0.28.0","deps":[],"cksum":"f25b1defd434b3aaa8a7a083d449ea9c20fc59ae949bdc4f2ccb778c16f48969","features":{},"yanked":false,"pubtime":"2026-12-13T03:44:08Z"}
 {"name":"bitnet-tryte","vers":"0.29.0","deps":[],"cksum":"13f398de7a5b50a3200289b9ee01cb3b92b25578a0d2ccaa132358487eb3b399","features":{},"yanked":false,"pubtime":"2026-12-13T05:42:08Z"}
+{"name":"bitnet-tryte","vers":"0.30.0","deps":[],"cksum":"3b771aec861329c9c10dc0459bed9dc46bdaede87206c85c1925e5d0fffc3582","features":{},"yanked":false,"pubtime":"2026-12-13T13:19:03Z"}
