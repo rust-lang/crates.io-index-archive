@@ -1,0 +1,1 @@
+{"name":"morrow-syntax","vers":"1.0.0","deps":[{"name":"morrow-core","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"22947426370fba6c52a073aaeb7eafd691e49427d914e7d021bb67d16fc2ba9e","features":{"default":[],"fmt":[]},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-13T00:34:02Z"}
