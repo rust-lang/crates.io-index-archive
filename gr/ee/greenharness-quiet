@@ -45,3 +45,4 @@
 {"name":"greenharness-quiet","vers":"6.16.0","deps":[],"cksum":"70862ba12bb75e007dcd307f5bdb2498b39df174707bfc2874e62f860f468909","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-11T13:13:34Z"}
 {"name":"greenharness-quiet","vers":"6.17.0","deps":[],"cksum":"f3969bdd49fe1e0149ca9fdff8bd8df89f285db62a3cb7e0571b0808ac3e85c9","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-12T22:13:24Z"}
 {"name":"greenharness-quiet","vers":"6.17.1","deps":[],"cksum":"c2a2db427d87a42fd6cdc2f06764bc0792138c70c9883a59b527671ecfac3040","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-13T01:21:51Z"}
+{"name":"greenharness-quiet","vers":"6.18.0","deps":[],"cksum":"81397a79ce14626b249edb23da62e447f9ae4a440ce86d88819ae884b3e226fb","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-13T12:18:56Z"}
