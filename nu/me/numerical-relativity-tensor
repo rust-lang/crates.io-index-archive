@@ -3,3 +3,4 @@
 {"name":"numerical-relativity-tensor","vers":"0.2.2","deps":[],"cksum":"5507ce21d7608e34708135dd3b2157b02f559316e5224598f9b90652d4323bf4","features":{"autodiff":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-12T08:48:01Z"}
 {"name":"numerical-relativity-tensor","vers":"0.3.0","deps":[],"cksum":"2a2daa1b4ffbb8a99ab8f3e36280480538f1fe9dc1f467bfc0d99127c3c7c9e4","features":{"autodiff":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-12T11:51:05Z"}
 {"name":"numerical-relativity-tensor","vers":"0.4.0","deps":[],"cksum":"5460cc6bf5f0a8ebe464de31074ed6fbbd2f1fe808ebb3530bbdad70aca24e11","features":{"autodiff":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-12T13:07:13Z"}
+{"name":"numerical-relativity-tensor","vers":"0.5.0","deps":[],"cksum":"6b048765a629f3146e7b1fa6fb68ae169b7ffd6cc91ed90800ec7c270d220667","features":{"autodiff":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T05:06:38Z"}
