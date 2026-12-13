@@ -13,3 +13,4 @@
 {"name":"byob-bundled","vers":"0.3.12","deps":[],"cksum":"e765fff5e644cd122de6b120336e30dbf01de621b15f585b5029a9efbbc96d34","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-29T15:58:17Z"}
 {"name":"byob-bundled","vers":"0.3.13","deps":[],"cksum":"685359ddd7d8225aa013d091d7bb2b0d6e32d3aacb1fcce693a20813b66c259a","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-05T23:56:40Z"}
 {"name":"byob-bundled","vers":"0.3.14","deps":[],"cksum":"d168051f5261e348c632dba9fd945307ed236b5d19948287c1e9a52d14cdae25","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-11T06:50:59Z"}
+{"name":"byob-bundled","vers":"0.3.15","deps":[],"cksum":"e322210627963d55dc4ad7eff6f9762f0584d5d8aee788ea27557d5eb2821d63","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T17:08:48Z"}
