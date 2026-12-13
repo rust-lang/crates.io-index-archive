@@ -1,2 +1,3 @@
 {"name":"html5lib-parser","vers":"0.1.0","deps":[],"cksum":"cedd6cba1085bd93589122f26f722f671ba299c6a8188a1760dab6ee660b9065","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-13T03:52:12Z"}
 {"name":"html5lib-parser","vers":"0.1.1","deps":[],"cksum":"59353551267d2dc199ecbde4b117d24207dc5e858820d572a20fb520c09a3378","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-13T03:57:57Z"}
+{"name":"html5lib-parser","vers":"0.1.2","deps":[],"cksum":"05ff01c30e933d80d8905c7ee9b9f9d29f0a6ac3417acb5b357cfb3dd0f69f9e","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-13T04:09:19Z"}
