@@ -27,3 +27,4 @@
 {"name":"nyxel-relay","vers":"0.7.1","deps":[],"cksum":"9368012e1ddf570982cc2d83cf3dd05d64f29b426d7a9cb1493b5937baeb7086","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-10T19:38:47Z"}
 {"name":"nyxel-relay","vers":"0.8.0","deps":[],"cksum":"e0f193ad80d51f788eb1316d860039846db715d7cb16f6cc00eecf0eb5378074","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-11T02:17:18Z"}
 {"name":"nyxel-relay","vers":"0.9.0","deps":[],"cksum":"c26e6874a7dff4c757f209bfcbc9affa3cafe1ac081abc6520a75e6bed7d3567","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T02:51:08Z"}
+{"name":"nyxel-relay","vers":"0.10.0","deps":[],"cksum":"c9ed67410cb606f4c24ae8446dda2708d0540ab3afe223be71cee61e7eaa9f76","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T10:54:37Z"}
