@@ -1,0 +1,1 @@
+{"name":"morrow-bytecode","vers":"1.0.0","deps":[{"name":"morrow-core","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a6d3a7cce0d943f18f95b078932237309c19a9e607a79a125c3036a860106196","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-13T00:33:59Z"}
