@@ -8,3 +8,4 @@
 {"name":"nuclei-macros","vers":"0.5.7","deps":[],"cksum":"a36400ff190033f9209cf269a6344736f334e1d4f7ec9b278da54eaf58076544","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-09T20:25:13Z"}
 {"name":"nuclei-macros","vers":"0.5.8","deps":[],"cksum":"353664366021a4b970ac3ef587f9adbe9f9a89c29b065a1f994f81ee7b9faef7","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-10T03:58:10Z"}
 {"name":"nuclei-macros","vers":"0.5.9","deps":[],"cksum":"9d1ee2ac413a92fd8864f89640633d32c5d4c994e1423dbe48777878f43bd9d1","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-24T04:22:23Z"}
+{"name":"nuclei-macros","vers":"0.5.10","deps":[],"cksum":"ebc40a00526e2f63cb0d75a73514d1c2490a5476edb6a279f0d59c1470211311","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-13T21:17:53Z"}
