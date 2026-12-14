@@ -7,3 +7,4 @@
 {"name":"day-persistence-macros","vers":"0.4.1","deps":[],"cksum":"2c8cb46437df8eb9edca8a702ae0f24b0fb55a17104d7b80b8d80b5e1bbbff3e","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-17T07:23:18Z"}
 {"name":"day-persistence-macros","vers":"0.4.2","deps":[],"cksum":"29355bd7ab0fa4f1774123de45f78445dd896d31a1f969275296d757ab11920a","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T22:20:19Z"}
 {"name":"day-persistence-macros","vers":"0.4.3","deps":[],"cksum":"edff53ba8f73d39932cbe66edbd192e199103cd7ebe2a7f3563efcc22f04f53f","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T19:04:55Z"}
+{"name":"day-persistence-macros","vers":"0.4.4","deps":[],"cksum":"c2a45e6df03d93b6d55735e68158642ef5e5cfdb668d3d8813b18f1739ad633c","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-14T02:18:31Z"}
