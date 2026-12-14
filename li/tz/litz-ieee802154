@@ -30,3 +30,4 @@
 {"name":"litz-ieee802154","vers":"0.16.9","deps":[],"cksum":"7ec3eac50be263dd65434bd0f861f20e7d988495eccc200c8bf34376f7829b10","features":{},"yanked":false,"pubtime":"2026-12-10T02:58:44Z"}
 {"name":"litz-ieee802154","vers":"0.16.10","deps":[],"cksum":"d45fc7975bcff9fec2f04472d1c55bdfb8d9e7ffdea0274d00825a43fe71fd0d","features":{},"yanked":false,"pubtime":"2026-12-10T03:19:50Z"}
 {"name":"litz-ieee802154","vers":"0.16.11","deps":[],"cksum":"5a60b549f431eb8bf35b98b0e257724d8ca3d56d4a1bcbc0c2a7b792c1987595","features":{},"yanked":false,"pubtime":"2026-12-13T03:22:57Z"}
+{"name":"litz-ieee802154","vers":"0.17.0","deps":[],"cksum":"d0bedb38bfc06416a6b4fbb6c783d31627da1fb0cdf8486d6a6c6461a711fb04","features":{},"yanked":false,"pubtime":"2026-12-14T04:45:05Z"}
