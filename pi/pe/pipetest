@@ -86,3 +86,4 @@
 {"name":"pipetest","vers":"2026.12.11","deps":[],"cksum":"8b164f412a9e3e18464b3028a5b020569dc3ae0eb2058a01046d09e519424bb7","features":{},"yanked":false,"pubtime":"2026-12-11T01:03:47Z"}
 {"name":"pipetest","vers":"2026.12.12","deps":[],"cksum":"1abc0bc2678152b02fbfa71cc33ed1841b8eb167a28e658b96494f7411a66c43","features":{},"yanked":false,"pubtime":"2026-12-12T01:03:38Z"}
 {"name":"pipetest","vers":"2026.12.13","deps":[],"cksum":"bde97a74728503b6fce20bedeb103850a7cfb467894b05f2b2d0c3835147f0d4","features":{},"yanked":false,"pubtime":"2026-12-13T01:03:37Z"}
+{"name":"pipetest","vers":"2026.12.14","deps":[],"cksum":"e1a728862b279778f1fa896dca9e8dc894d28b39a3b78a89e2f4c6c2bd1c5973","features":{},"yanked":false,"pubtime":"2026-12-14T01:03:35Z"}
