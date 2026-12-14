@@ -14,3 +14,4 @@
 {"name":"chinese-identification-card","vers":"11.3.0","deps":[],"cksum":"4d4964a9bb076796d418dffc7c87a5ff821733ce9ec7f17d1f34db7d2f6f6974","features":{},"yanked":false,"pubtime":"2026-12-06T20:13:22Z"}
 {"name":"chinese-identification-card","vers":"11.4.0","deps":[],"cksum":"44f315e5df9b70c29cb20394813a16d8b821b041e6e34b030cfce7cd36ebde27","features":{},"yanked":false,"pubtime":"2026-12-08T13:09:25Z"}
 {"name":"chinese-identification-card","vers":"11.4.1","deps":[],"cksum":"1f5b46e00ae36b34bd05cc506ecd50a5c63dbac26b5b57b295925e4f2d5805c0","features":{},"yanked":false,"pubtime":"2026-12-12T23:43:19Z"}
+{"name":"chinese-identification-card","vers":"11.4.2","deps":[],"cksum":"9734e13d1a6e8072c73f8accc1b546ee3884373b32afea68eafa1e8f7bc3f2a5","features":{},"yanked":false,"pubtime":"2026-12-14T04:06:57Z"}
