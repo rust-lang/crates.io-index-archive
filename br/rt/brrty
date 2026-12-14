@@ -180,3 +180,4 @@
 {"name":"brrty","vers":"0.2.91","deps":[],"cksum":"3abf66a76ef8798142cf02ec02f5a8321c5cbba34bf9c06f3064126e36f6285a","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T02:29:16Z"}
 {"name":"brrty","vers":"0.2.92","deps":[],"cksum":"f75990bafd1272a394c18af992877e090b3c980b1581dfdb0fbff985d44b4dd0","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T03:32:44Z"}
 {"name":"brrty","vers":"0.2.93","deps":[],"cksum":"9a9e62b8838edf20e574a3c3802126d12d4a4e9549856b96d036926ce22e46ca","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T17:20:35Z"}
+{"name":"brrty","vers":"0.2.94","deps":[],"cksum":"3be90d2a56a97cb4cbe10e639a9dfeb2a7c8e8f57d3ff7968dd4eaa240732df9","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-14T01:34:50Z"}
