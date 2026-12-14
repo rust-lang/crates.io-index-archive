@@ -3,3 +3,4 @@
 {"name":"ketama-hash-ring","vers":"11.3.0","deps":[],"cksum":"1c7cdf4517fca264a49397a9920c47a5d2f2da026b7c8cb8cba348da57d77c28","features":{},"yanked":false,"pubtime":"2026-12-06T20:14:25Z"}
 {"name":"ketama-hash-ring","vers":"11.4.0","deps":[],"cksum":"b3d00d328f16161d0fb4c966661ab01bba36d9c4454b767b8fe2fd7d3c130aa2","features":{},"yanked":false,"pubtime":"2026-12-08T13:10:19Z"}
 {"name":"ketama-hash-ring","vers":"11.4.1","deps":[],"cksum":"db50a9323690ba93d690c176384c2fdb703052e464a588fec3552ceca7e0a198","features":{},"yanked":false,"pubtime":"2026-12-12T23:44:19Z"}
+{"name":"ketama-hash-ring","vers":"11.4.2","deps":[],"cksum":"a1353c58b56ac2a958d5a716dbe056e19605f8d6e26feff9813bbe29a7a57ccb","features":{},"yanked":false,"pubtime":"2026-12-14T04:07:59Z"}
