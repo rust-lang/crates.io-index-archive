@@ -1,0 +1,1 @@
+{"name":"island-core","vers":"0.1.0","deps":[{"name":"windows","req":"^0.101","features":["Foundation","Foundation_Numerics","UI_Composition"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"42e170ea695c749a8df87443714b9e37f15901d9c118034e1be10d2800d9fd55","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-14T07:41:52Z"}
