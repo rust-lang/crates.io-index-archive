@@ -5,3 +5,4 @@
 {"name":"puy-stdlib","vers":"0.0.8","deps":[],"cksum":"966734526412b5cc5a9907a9c8aee550f03d16dd9a475bd0c452e07a5bfa209f","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-01T16:31:51Z"}
 {"name":"puy-stdlib","vers":"0.0.9","deps":[],"cksum":"980039fca344529d82e23f3816d3b350b8e8f81694d7944525bf4637c8fe9aed","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-08T08:00:43Z"}
 {"name":"puy-stdlib","vers":"0.1.0","deps":[],"cksum":"ec5386e032b3a9dc05db13e40dee98516bedbb028cf6e531176caf95856aa381","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-12T05:13:53Z"}
+{"name":"puy-stdlib","vers":"0.1.1","deps":[],"cksum":"225331b48fab5d1de1106e1d34d0d5ee4af516e08ce3cd8c838a924633dc2b61","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-14T05:07:18Z"}
