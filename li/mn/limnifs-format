@@ -79,3 +79,4 @@
 {"name":"limnifs-format","vers":"0.3.62","deps":[],"cksum":"b12d0bcae43c622be3966cc088d1c343c306c38531780a5b205aa75ee86be6e5","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-12T04:10:11Z"}
 {"name":"limnifs-format","vers":"0.3.63","deps":[],"cksum":"5e1d6555b7c090fdc918fa8e84153a368f3e035397902b07127565a566c5d6b1","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-13T08:15:08Z"}
 {"name":"limnifs-format","vers":"0.3.64","deps":[],"cksum":"cf79f8bc67a4e678afafc3e1bcb0aec9c674fd8a8c3033c3958f755a529831d1","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-13T14:03:52Z"}
+{"name":"limnifs-format","vers":"0.3.65","deps":[],"cksum":"d55ebc9b8002c40e024b96db9169622a0f9696231c408db0be001301c88e0019","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T08:11:21Z"}
