@@ -5,3 +5,4 @@
 {"name":"atomic-circuit-breaker","vers":"11.3.0","deps":[],"cksum":"6d8198575cb0ffdee3eaacf39cb775c1e608ebde1678d5b3a58e9a89543d65a0","features":{},"yanked":false,"pubtime":"2026-12-06T20:14:15Z"}
 {"name":"atomic-circuit-breaker","vers":"11.4.0","deps":[],"cksum":"efee78a9efb3063efd48a6ab33c82696ecb3178e576b7c5e90e6f87c215b0152","features":{},"yanked":false,"pubtime":"2026-12-08T13:10:10Z"}
 {"name":"atomic-circuit-breaker","vers":"11.4.1","deps":[],"cksum":"bfb6f5237cddc9c44677cf30e78828933d13f578b39e3b173f6d4770e8ed9b9d","features":{},"yanked":false,"pubtime":"2026-12-12T23:44:09Z"}
+{"name":"atomic-circuit-breaker","vers":"11.4.2","deps":[],"cksum":"6e8806348a9cbbcf3f93a34dd3559b7886f36c45fe88f585fd8f759379299b12","features":{},"yanked":false,"pubtime":"2026-12-14T04:07:49Z"}
