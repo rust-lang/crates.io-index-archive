@@ -19,3 +19,4 @@
 {"name":"crawlberg-robots","vers":"1.13.7","deps":[],"cksum":"55982ab6718701c6b452441bc48d6550449dc60404d6f80d410ac7419598806a","features":{},"yanked":false,"pubtime":"2026-12-03T03:25:39Z"}
 {"name":"crawlberg-robots","vers":"2.0.0","deps":[],"cksum":"bd87d1bfc0a53f5fd66833c04d2274895592e0d5456b4fbf84be3e140fb517ab","features":{},"yanked":false,"pubtime":"2026-12-09T05:47:30Z"}
 {"name":"crawlberg-robots","vers":"2.0.1","deps":[],"cksum":"ba5d34cf7292ffdfcac0066b7eabbbf7e68cda19d1057a7696070b6c58603365","features":{},"yanked":false,"pubtime":"2026-12-10T21:05:05Z"}
+{"name":"crawlberg-robots","vers":"2.1.0","deps":[],"cksum":"47de77bc1d2be18835b94953280d01be572a872dba08bcdf4218f4ac2e46127a","features":{},"yanked":false,"pubtime":"2026-12-14T06:26:46Z"}
