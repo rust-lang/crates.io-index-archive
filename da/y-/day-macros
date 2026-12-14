@@ -43,3 +43,4 @@
 {"name":"day-macros","vers":"0.7.21","deps":[],"cksum":"8a3f110cd215e2fcca444f647d2cbcb9aa08a6263936a45832afe8e45d93c9b8","features":{},"yanked":false,"pubtime":"2026-12-11T00:52:03Z"}
 {"name":"day-macros","vers":"0.8.0","deps":[],"cksum":"7c3ae63d8c61bf85cbc50898ef6b61750cf3d909460c46da030a74194431071c","features":{},"yanked":false,"pubtime":"2026-12-12T07:41:35Z"}
 {"name":"day-macros","vers":"0.8.1","deps":[],"cksum":"3fd28b33883c293b5df68f02314d3e145c5cdb3d497a9333de9bf6ea959a9998","features":{},"yanked":false,"pubtime":"2026-12-13T04:59:51Z"}
+{"name":"day-macros","vers":"0.8.2","deps":[],"cksum":"93a9e6537ffb884287213d9b3335a122905124bee56c6c9216672f68bb302727","features":{},"yanked":false,"pubtime":"2026-12-14T05:12:46Z"}
