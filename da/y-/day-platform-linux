@@ -27,3 +27,4 @@
 {"name":"day-platform-linux","vers":"0.7.21","deps":[],"cksum":"692a8076861f0937ef135d7170259dd77c4cfef55ae9ada2a8726223911c87ea","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-11T00:52:05Z"}
 {"name":"day-platform-linux","vers":"0.8.0","deps":[],"cksum":"cc1fa807017f772e70350b0e6ea76e4914650751d1494dc5235991c7917ec461","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T07:41:37Z"}
 {"name":"day-platform-linux","vers":"0.8.1","deps":[],"cksum":"d8767881a1e4d29204e6d9b049639e933790669e2b16e28c42d525789657a2ac","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T04:59:53Z"}
+{"name":"day-platform-linux","vers":"0.8.2","deps":[],"cksum":"0250ad3a3dcc7a84f6b5e907d31333f75273dd1169ddf4ce659f506b68f5bccc","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-14T05:12:48Z"}
