@@ -30,3 +30,4 @@
 {"name":"fastwsp","vers":"0.4.11","deps":[],"cksum":"53b30f38339dfd6c130d43e2e63934b96d185d165fe58de770806088a7e5edba","features":{"default":[],"trained":[]},"yanked":false,"pubtime":"2026-12-13T22:16:15Z"}
 {"name":"fastwsp","vers":"0.4.12","deps":[],"cksum":"42655a9139335fad795b7a3f0a653fcd8a09da4f252e563ec1b74575c36d168e","features":{"default":[],"trained":[]},"yanked":false,"pubtime":"2026-12-13T22:53:33Z"}
 {"name":"fastwsp","vers":"0.4.13","deps":[],"cksum":"3ccb12931778b79cef908b58ba0eecda00b84b467f154ec32ca075011e4defbe","features":{"default":[],"trained":[]},"yanked":false,"pubtime":"2026-12-13T23:31:46Z"}
+{"name":"fastwsp","vers":"0.4.14","deps":[],"cksum":"01243cdb4951defaa76e4e70a6a969e8a1de49bf15bbd11e789cfbfd6e603318","features":{"default":[],"trained":[]},"yanked":false,"pubtime":"2026-12-14T00:44:56Z"}
