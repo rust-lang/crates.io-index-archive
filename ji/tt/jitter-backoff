@@ -3,3 +3,4 @@
 {"name":"jitter-backoff","vers":"11.3.0","deps":[],"cksum":"2da933133bd9f47e5bf01ab44245c70cf29600035bb59b65d06b9ff850bf7673","features":{},"yanked":false,"pubtime":"2026-12-06T20:15:13Z"}
 {"name":"jitter-backoff","vers":"11.4.0","deps":[],"cksum":"531ffc73f9924566c8b183bd9a9f7f670364d715c8a8b89431cdbe711c190b5f","features":{},"yanked":false,"pubtime":"2026-12-08T13:11:13Z"}
 {"name":"jitter-backoff","vers":"11.4.1","deps":[],"cksum":"afa227bd9df487de410d59854242d85918ff723d2cd6eb820c27a0531d8444fc","features":{},"yanked":false,"pubtime":"2026-12-12T23:45:13Z"}
+{"name":"jitter-backoff","vers":"11.4.2","deps":[],"cksum":"8d5ce333e719fdc5af7f52e799ce11581cdef7575f9a7dfb1fbd855a4e640f41","features":{},"yanked":false,"pubtime":"2026-12-14T04:09:13Z"}
