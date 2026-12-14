@@ -117,3 +117,4 @@
 {"name":"haste-rate-limit","vers":"0.131.15","deps":[],"cksum":"77e3898e6d88ad76b337c4bd753b384f8816ef606606c838bf720eab80e56db8","features":{},"yanked":false,"pubtime":"2026-12-13T03:44:42Z"}
 {"name":"haste-rate-limit","vers":"0.131.16","deps":[],"cksum":"932b2ea219173c8486ed8b12fc866d2a1b10f0b28492c33116a945dadf6ad703","features":{},"yanked":false,"pubtime":"2026-12-13T04:57:06Z"}
 {"name":"haste-rate-limit","vers":"0.131.17","deps":[],"cksum":"dac89d8b97444294a01b960404c52b74dad31dadfec7d92c26326986ae8e206a","features":{},"yanked":false,"pubtime":"2026-12-13T07:46:07Z"}
+{"name":"haste-rate-limit","vers":"0.131.18","deps":[],"cksum":"7189c35b0cd611fac6d949f7a6be009a8c6a67c650ee8990b0f6b3144a5b5b92","features":{},"yanked":false,"pubtime":"2026-12-14T05:44:33Z"}
