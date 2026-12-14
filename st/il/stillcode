@@ -9,3 +9,4 @@
 {"name":"stillcode","vers":"0.1.8","deps":[],"cksum":"b95e581d8d684ce0a81b360cdbcae6b12cff2a33afc4db135e87f94e4539c364","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-09T21:43:34Z"}
 {"name":"stillcode","vers":"0.1.9","deps":[],"cksum":"163d2799a5eccff13a45a35963de23818231fb0f8b11793aa4e09522b304f977","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-09T21:50:00Z"}
 {"name":"stillcode","vers":"0.2.0","deps":[],"cksum":"8e2da8790f4fc62d344815bb5df3903cec027f4aa9980b89f49f87baf18c3aba","features":{"default":["v1","v2"],"v1":[],"v2":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-13T13:09:54Z"}
+{"name":"stillcode","vers":"0.3.0","deps":[],"cksum":"b24c53780d6f1bbccadbd3aa40eb09d866d32654d258e95df32e24cd8f48fdb0","features":{"default":["v1","v2"],"v1":[],"v2":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-14T06:28:11Z"}
