@@ -32,3 +32,4 @@
 {"name":"litz-core","vers":"0.16.9","deps":[],"cksum":"8f205d368e3dd53e1fa34207ec39585b4652530c9795a433b0b801e5f1fecd3e","features":{},"yanked":false,"pubtime":"2026-12-10T02:58:38Z"}
 {"name":"litz-core","vers":"0.16.10","deps":[],"cksum":"4a971106f6ba0ec769e07c043a78d75bb4a4d44519bd912d4dd4c77f0d1bc862","features":{},"yanked":false,"pubtime":"2026-12-10T03:19:42Z"}
 {"name":"litz-core","vers":"0.16.11","deps":[],"cksum":"2eff4412437234bdca0c8c63a97fbe75b17a638ef0bda4812eefe580b9597595","features":{},"yanked":false,"pubtime":"2026-12-13T03:22:52Z"}
+{"name":"litz-core","vers":"0.17.0","deps":[],"cksum":"a9bfc65e5a1268609bb92960beb9cfef00fe46d8b454084f3613e605ced935d4","features":{},"yanked":false,"pubtime":"2026-12-14T04:44:59Z"}
