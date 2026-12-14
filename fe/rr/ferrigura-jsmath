@@ -15,3 +15,4 @@
 {"name":"ferrigura-jsmath","vers":"0.10.0","deps":[],"cksum":"5b291de5a7dc56eecb9f5247a3eaff5b0d6b1fea646053f1b587995e0475fd33","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-27T20:55:08Z"}
 {"name":"ferrigura-jsmath","vers":"0.11.0","deps":[],"cksum":"94e357379c8ef1a38407a4a989e598a6500526fa0fff06cc87ef036985817780","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-29T16:01:50Z"}
 {"name":"ferrigura-jsmath","vers":"0.12.1","deps":[],"cksum":"0fe27c26d4970f9c8023fbe858beef61d4ae7a25deb9cfda38e0df7f1814f641","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T19:58:19Z"}
+{"name":"ferrigura-jsmath","vers":"0.13.0","deps":[],"cksum":"abb28cae571992b236ee42990339e3c1d6f647a834c92cdff2be147114c7416f","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-14T06:56:04Z"}
